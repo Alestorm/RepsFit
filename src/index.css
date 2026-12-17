@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #09090B;
+  --bg-surface: #18181B;
+  --bg-elevated: #27272A;
+  --border-subtle: #27272A;
+  --text-primary: #FAFAFA;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+
+  /* Dynamic Accent */
+  --accent-primary: #A3E635;
+  --accent-foreground: #09090B;
+  --accent-border: rgba(163, 230, 53, 0.6);
+  --accent-soft: rgba(163, 230, 53, 0.15);
+}
+
+/* Ensure form controls are always selectable & editable on iOS/Android */
+input,
+textarea,
+select {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+/* Remove native search clear icon so custom X buttons never double up */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Hide number input spinners so centered numeric weights stay aligned */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+/* Tabular figures for numbers, weights, timers */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Safe area insets for mobile notched devices */
+.safe-pb {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 12px);
+}
+.safe-pt {
+  padding-top: max(env(safe-area-inset-top, 0px), 12px);
+}
+
+/* Smooth transitions */
+.transition-all-custom {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Hide scrollbar for clean mobile tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle visible horizontal scrollbar for chip rows */
+.thin-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #3f3f46 transparent;
+}
+.thin-scrollbar::-webkit-scrollbar {
+  height: 4px;
+}
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #3f3f46;
+  border-radius: 9999px;
+}
+
+/* Keyframe animations for screen transitions & badges */
+/* Note: ending at transform: none avoids creating a permanent containing block for fixed elements */
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes backdropFade {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes modalSheetIn {
+  0% {
+    opacity: 0.96;
+    transform: translateY(24px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes restPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(163, 230, 53, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(163, 230, 53, 0);
+  }
+}
+
+@keyframes flashTimerAlert {
+  0%, 100% {
+    background-color: var(--bg-surface);
+  }
+  50% {
+    background-color: rgba(163, 230, 53, 0.35);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInScale 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-slide-up {
+  animation: slideUp 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-backdrop-fade {
+  animation: backdropFade 0.2s ease-out;
+}
+
+.animate-modal-sheet {
+  animation: modalSheetIn 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-rest-pulse {
+  animation: restPulse 2s infinite cubic-bezier(0.4, 0, 0.6, 1);
+}
+
+.animate-flash-alert {
+  animation: flashTimerAlert 0.75s ease-in-out infinite;
+}

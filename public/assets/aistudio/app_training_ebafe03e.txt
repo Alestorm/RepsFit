@@ -1,0 +1,291 @@
+================================================================================
+ESPECIFICACIÓN TÉCNICA MAESTRA Y PROMPT DE DESARROLLO:
+APLICACIÓN WEB PROGRESIVA (PWA) DE ENTRENAMIENTO Y TRACKING DE GIMNASIO
+================================================================================
+
+1. ROL Y OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Actúa como un Arquitecto de Software Senior y Desarrollador Full-Stack experto en
+aplicaciones de fitness y experiencia de usuario móvil (Mobile-First / PWA).
+
+Objetivo: Diseñar y construir una Aplicación Web Progresiva (PWA) moderna,
+rápida y 100 % offline-first para crear rutinas personalizadas, registrar
+entrenamientos en tiempo real y adaptar dinámicamente el volumen y la intensidad
+según el estado físico del usuario, operando sin backend, sin bases de datos en
+la nube, sin servicios externos de terceros y sin API keys.
+
+2. ARQUITECTURA, STACK TECNOLÓGICO Y DESPLIEGUE (100 % AUTÓNOMO)
+--------------------------------------------------------------------------------
+- Frontend: React + TypeScript + Vite (compilación 100 % estática para hosting en
+  Vercel sin uso de Serverless Functions ni peticiones recurrentes).
+- Estilos y UI: Tailwind CSS + componentes accesibles (shadcn/ui o Radix UI).
+- Persistencia Local (Offline-First): IndexedDB gestionado con Dexie.js +
+  Zustand para estado de UI y sesión activa.
+- PWA y Caché Offline: vite-plugin-pwa con estrategia de precaching completo de
+  activos estáticos (HTML, JS, CSS, íconos, fuentes locales y gráficos SVG/WebP).
+- Visualización de Datos: Recharts (o Chart.js) para gráficos de progreso,
+  tonelaje y sobrecarga progresiva.
+- Cero Dependencias Externas y Cero API Keys:
+  * Prohibido integrar SDKs de terceros, autenticaciones en la nube, llamadas a
+    APIs externas (YouTube Data API, Google Fonts CDN, analíticas) o cualquier
+    funcionalidad que requiera credenciales o conexión obligatoria.
+  * Empaquetar fuentes localmente (ej. @fontsource) dentro del bundle estático.
+  * Desactivar scripts de analítica externa para mantener el consumo de ancho
+    de banda en Vercel cercano a cero tras la primera descarga.
+
+3. ESTRATEGIA DE ALMACENAMIENTO, PERSISTENCIA Y PORTABILIDAD
+--------------------------------------------------------------------------------
+- Base de Datos Local (Dexie.js / IndexedDB):
+  * Almacenamiento asíncrono con índices por fecha, ejercicioId y grupoMuscular
+    para consultas rápidas sin bloquear la interfaz móvil.
+  * Solicitar almacenamiento persistente al arrancar la aplicación mediante
+    `navigator.storage?.persist()` para evitar purgas automáticas del navegador.
+  * Banner discreto (detectando `display-mode: standalone`) recomendando al
+    usuario instalar la PWA en su pantalla de inicio (especialmente crítico en
+    iOS Safari, donde los datos web sin instalar pueden expirar tras 7 días de
+    inactividad).
+- Respaldo y Sincronización Manual (Exportar / Importar JSON):
+  * Dado que no existe backend y los datos viven en el navegador de cada
+    dispositivo, incluir exportación e importación completa en archivo `.json`.
+  * Incluir un campo obligatorio `schemaVersion` tanto en Dexie.js como en el
+    archivo JSON exportado para soportar migraciones futuras sin pérdida de datos.
+
+4. SISTEMA DE DISEÑO, PALETA DE COLORES Y TEMA DINÁMICO PERSONALIZABLE
+--------------------------------------------------------------------------------
+A. Filosofía Visual (Dark-First & High-Contrast):
+   - Entorno de uso: Gimnasio con iluminación cenital intensa y uso con una sola
+     mano bajo fatiga física.
+   - Escala base Zinc oscura (evitando `#000000` puro para prevenir efecto halo)
+     y uso obligatorio de `tabular-nums` en pesos, repeticiones, RIR y cronómetro.
+
+B. Capa 1 — Superficies y Neutros (Inmutables):
+   - Fondo Principal (`--bg-canvas` / `bg-zinc-950`): `#09090B`
+   - Superficie de Tarjetas (`--bg-surface` / `bg-zinc-900`): `#18181B`
+   - Superficie Elevada / Inputs (`--bg-elevated` / `bg-zinc-800`): `#27272A`
+   - Borde Estructural Base (`--border-subtle` / `border-zinc-800`): `#27272A`
+   - Texto Principal (`--text-primary` / `text-zinc-50`): `#FAFAFA`
+   - Texto Secundario / Referencia histórica (`--text-secondary` / `text-zinc-400`): `#A1A1AA`
+   - Texto Terciario / Metadatos (`--text-muted` / `text-zinc-500`): `#71717A`
+
+C. Capa 2 — Color de Acento Dinámico (Personalizable por el Usuario):
+   - El usuario elige su color de identidad en Ajustes o Dashboard (`userSettings.accentColor`
+     en IndexedDB). Este color redefine botones CTA, bordes de tarjetas activas,
+     líneas divisoras, indicadores de progreso y curvas principales en Recharts.
+   - Variables CSS en `:root`:
+     * `--accent-primary`: Color sólido principal.
+     * `--accent-foreground`: Texto sobre acento (calculado automáticamente por
+       luminancia relativa para garantizar contraste WCAG AA >= 4.5:1).
+     * `--accent-border`: Bordes destacados de cards activas y focus rings (50–70% opacidad).
+     * `--accent-soft`: Fondo translúcido para badges y filas seleccionadas (12–15% opacidad).
+   - Presets Predefinidos Recomendados:
+     1. Verde Lima Eléctrico (Default): `#A3E635` (texto `#09090B`)
+     2. Cian Técnico: `#22D3EE` (texto `#09090B`)
+     3. Naranja Voltaje: `#FB923C` (texto `#09090B`)
+     4. Violeta Neón: `#A78BFA` (texto `#09090B`)
+     5. Rosa Coral: `#FB7185` (texto `#09090B`)
+     6. Blanco Monocromo: `#FAFAFA` (texto `#09090B`)
+     *(Soportar además selector libre HEX con cálculo automático de contraste).*
+
+D. Capa 3 — Colores Semánticos Fijos (No alterados por el tema personal):
+   - Serie Completada / Músculo Recuperado (> 48h): `#10B981` (`emerald-500`).
+   - Modos de Intensidad:
+     * Rápida: `#38BDF8` (`sky-400`)
+     * Normal: Usa `--accent-primary` del usuario
+     * Intensa: `#F97316` (`orange-500`)
+   - Alertas de Fatiga y Seguridad:
+     * Advertencia Moderada (< 48h o agujetas leves): `#FBBF24` (`amber-400`)
+     * Alerta Crítica (Demanda lumbar/agarre alta o Deload): `#EF4444` (`red-500`)
+
+5. MODELO DE DATOS Y REGLAS DE DOMINIO (types.ts)
+--------------------------------------------------------------------------------
+A. Separación Estricta entre Plantilla y Sesión Ejecutada:
+   - `WorkoutTemplate`: Define la estructura base reutilizable de una rutina.
+   - `WorkoutSession`: Instancia independiente clonada y transformada al iniciar
+     un entrenamiento. Cualquier sustitución de ejercicio o ajuste de series
+     "en vivo" modifica únicamente la `WorkoutSession` activa, preservando intacta
+     la plantilla original y el historial previo.
+
+B. Catálogo Inteligente de Ejercicios (`Exercise`):
+   - Precargado inicialmente con 35–45 ejercicios fundamentales y accesorios
+     cubriendo todos los grupos musculares: Pecho, Espalda, Hombros, Bíceps,
+     Tríceps, Cuádriceps, Isquiotibiales, Glúteos, Pantorrillas, Antebrazo,
+     Abdomen.
+   - Metadatos obligatorios por ejercicio:
+     * `id`: string
+     * `nombre`: string
+     * `grupoPrincipal`: MuscleGroup
+     * `gruposSecundarios`: MuscleGroup[]
+     * `patronMovimiento`: 'Empuje horizontal' | 'Empuje vertical' |
+       'Tirón horizontal' | 'Tirón vertical' | 'Sentadilla' |
+       'Bisagra de cadera' | 'Empuje de cadera' | 'Aislamiento'
+     * `equipo`: 'Barra libre' | 'Mancuernas' | 'Máquina Smith' | 'Polea' |
+       'Máquina guiada' | 'Peso corporal'
+     * `demandaLumbar`: 'Baja' | 'Media' | 'Alta'
+     * `demandaAgarre`: 'Baja' | 'Media' | 'Alta'
+     * `equivalentes`: string[] (IDs de ejercicios sustitutos compatibles)
+     * `esPersonalizado`: boolean (permitir crear y editar ejercicios propios)
+     * `visuals`?: `{ stepImages?: [string, string]; cues?: string[] }`
+     * `videoUrl`?: string (opcional; enlace directo fijado por el usuario).
+
+C. Registro de Series y Unidades Canónicas:
+   - Clasificación de series (`tipoSerie`: 'calentamiento' | 'efectiva'): Solo las
+     series efectivas computan para el volumen semanal, el tonelaje de trabajo y
+     las referencias históricas de sobrecarga progresiva.
+   - Unidad canónica interna: Todos los pesos se almacenan internamente en
+     kilogramos (`kg`) y se convierten en la capa de presentación si el usuario
+     elige visualizar en libras (`lb`), evitando inconsistencias en gráficas.
+   - Conteo de volumen semanal: El `grupoPrincipal` recibe `1.0` serie efectiva
+     por serie completada; los `gruposSecundarios` reciben `0.5` series
+     efectivas (configurable en ajustes).
+
+6. GESTIÓN DE GRÁFICOS Y VIDEOS DEMOSTRATIVOS (OFFLINE + SIN API KEYS)
+--------------------------------------------------------------------------------
+A. Capa Base Offline (Siempre disponible sin red):
+   - No incrustar reproductores de YouTube (`<iframe>`) dentro de la aplicación,
+     ya que cargan 500 KB–1.5 MB de scripts externos, consumen datos en segundo
+     plano y fallan sin conexión.
+   - Usar recursos locales empaquetados y cacheados por el Service Worker:
+     * Mapa anatómico SVG dinámico (< 20 KB total) que resalta `grupoPrincipal`
+       con `--accent-primary` y `gruposSecundarios` con `--accent-soft`, más
+       2–3 puntos clave de ejecución (`cues`).
+     * Opcionalmente imágenes estáticas locales de 2 pasos (inicio/fin) en `.webp`
+       (evitando archivos `.gif` pesados).
+
+B. Capa Complementaria Online Opcional (Sin API Keys ni Servicios Externos):
+   - Abrir videos externamente (`target="_blank" rel="noopener noreferrer"`) para
+     que Android/iOS deriven el enlace a la app nativa de YouTube (respetando el
+     ahorro de datos móvil del usuario y sin perder el temporizador activo).
+   - Consultar `navigator.onLine` para mostrar el botón "Ver técnica ↗" solo
+     cuando exista conexión a internet; en modo offline la app nunca intenta
+     realizar peticiones externas.
+
+C. Estrategia "Búsqueda Dinámica + Fijar Bajo Demanda" (`videoHelper.ts`):
+   - Cero API keys, cero scraping en cliente y cero mantenimiento manual:
+     1. Si `exercise.videoUrl` existe, abrir ese enlace directo (soportando
+        marcas de tiempo como `?t=18` para saltar introducciones).
+     2. Si `exercise.videoUrl` está vacío, construir localmente en JavaScript una
+        URL estándar (`https://www.youtube.com/results?search_query=...`)
+        combinando `nombre + equipo + 'tecnica correcta'` (con filtro opcional
+        de `shorts` o canal preferido).
+     3. Permitir pegar y guardar un `videoUrl` fijo desde la edición rápida del
+        ejercicio en IndexedDB cuando el usuario encuentre una buena referencia.
+     4. *(Opcional en tiempo de desarrollo)*: Si se desea prellenar enlaces
+        exactos en `exercises.json` antes de compilar, ejecutar localmente en la
+        máquina de desarrollo un script único con `yt-dlp` (`ytsearch3:...`)
+        sin necesidad de API keys, dejando el resultado estático en el JSON.
+
+7. FUNCIONALIDADES PRINCIPALES Y MOTORES LÓGICOS
+--------------------------------------------------------------------------------
+A. Constructor de Rutinas + Motor Anti-Solapamiento y Fatiga:
+   - Creación desde cero o desde plantillas divididas (ej. Empuje/Tirón/Pierna,
+     Torso/Pierna, Full Body).
+   - Indicador en tiempo real del volumen total de series efectivas por grupo
+     muscular al armar la rutina.
+   - Reglas de alerta preventiva:
+     1. Sobrecarga lumbar: Advertir si la sesión acumula más de 2 ejercicios o
+        más de 6 series efectivas con `demandaLumbar: 'Alta'` (ej. Sentadilla
+        libre + Peso muerto rumano + Hip thrust pesado).
+     2. Recuperación muscular (< 48h y agujetas): Advertir si un grupo muscular
+        principal fue entrenado hace menos de 48 horas O si en el último chequeo
+        físico el usuario reportó agujetas/macurca alta en ese grupo, incluso si
+        ya pasaron más de 48 horas.
+
+B. Selector Dinámico de Modo de Intensidad (`intensityEngine.ts`):
+   Al iniciar cualquier rutina, el usuario elige uno de 3 modos deterministas:
+   1. Rutina Rápida (~30–40 min):
+      - Filtra los 3–4 ejercicios prioritarios de la plantilla (priorizando
+        patrones compuestos sobre `Aislamiento` y manteniendo el orden base).
+      - Ajusta a 2–3 series efectivas por ejercicio.
+      - Descansos cortos: 45–60 segundos.
+      - Agrupa ejercicios de aislamiento compatibles (antagonistas o de distinto
+        grupo muscular, nunca dos ejercicios con `demandaLumbar: 'Alta'`) en
+        superseries sugeridas.
+      - RIR objetivo: 2.
+   2. Rutina Normal (~50–60 min):
+      - Mantiene los 4–5 ejercicios de la plantilla.
+      - Ajusta a 3–4 series efectivas por ejercicio.
+      - Descansos estándar: 60–90 segundos.
+      - RIR objetivo: 1–2.
+   3. Rutina Intensa (~60–75 min):
+      - Mantiene 4–5 ejercicios con alta demanda mecánica.
+      - Ajusta a 3–4 series efectivas con descansos largos en compuestos
+        (90–120 segundos) y estándar en accesorios (60–90 segundos).
+      - Añade etiquetas de técnicas de intensidad en la última serie efectiva
+        (ej. Drop Set, Pausa isométrica de 1–2 seg, Excéntrica lenta de 3 seg).
+      - RIR objetivo: 0–1 (cerca o al fallo técnico).
+
+C. Modo Entrenamiento Activo (UX Optimizada para Gimnasio):
+   - Diseño Mobile-First de alto contraste, botones grandes (>= 44–48 px)
+     operables con una sola mano y bloqueo de recarga accidental durante la sesión.
+   - Screen Wake Lock API (`navigator.wakeLock`): Mantener la pantalla encendida
+     mientras la vista de entrenamiento activo esté abierta.
+   - Referencia histórica inline: Mostrar junto a cada serie el peso,
+     repeticiones y RIR logrados en la última sesión efectiva de ese ejercicio.
+   - Registro rápido por serie: Tipo de serie, Peso, Repeticiones, RIR y check de
+     completado.
+   - Temporizador de descanso resiliente a segundo plano:
+     * Calcular el tiempo restante mediante marcas de tiempo reales
+       (`endTime - Date.now()`) y persistir `endTime` en estado/IndexedDB para
+       que siga funcionando con exactitud si el teléfono se bloquea o el usuario
+       cambia de app.
+     * Controles rápidos: +15s, -15s y Saltar descanso.
+     * Alertas multimodales compatibles con iOS y Android: Desbloquear un
+       `AudioContext` (Web Audio API) al iniciar la sesión para emitir alerta
+       sonora, combinar con `navigator.vibrate` (cuando esté disponible) y
+       parpadeo visual alternando `--accent-primary` y `--bg-surface`.
+   - Botón "Sustituir Ejercicio en Vivo":
+     * Muestra alternativas de `equivalentes` o del mismo `patronMovimiento` y
+       `grupoPrincipal`, permitiendo filtrar rápidamente por equipo disponible o
+       baja demanda lumbar / de agarre ante molestias físicas.
+
+D. Registro de Estado Físico, Molestias y Descargas (Deload):
+   - Chequeo rápido pre/post entrenamiento: Nivel de energía (1–5), nivel de
+     agujetas por grupo muscular y notas de molestias físicas (ej. "molestia en
+     muñeca derecha, evitar agarre pesado").
+   - Calendario visual de actividad con rachas, grupos trabajados y sugerencia
+     automática de semana de descarga (*deload*) tras 4–6 semanas consecutivas de
+     alta frecuencia/volumen o caída sostenida en el nivel de energía.
+
+E. Estadísticas y Progreso:
+   - Historial cronológico con filtros por rutina, ejercicio y rango de fechas.
+   - Gráficos de evolución de peso máximo estimado (1RM estimado), tonelaje
+     total por sesión y repeticiones por ejercicio usando `--accent-primary`.
+   - Resumen semanal de series efectivas por grupo muscular con rangos
+     orientativos de volumen.
+
+8. ESTRUCTURA DE NAVEGACIÓN
+--------------------------------------------------------------------------------
+1. Inicio (Dashboard): Resumen semanal, estado de recuperación muscular (mapa
+   anatómico), último entrenamiento, botón de inicio rápido y respaldo JSON.
+2. Mis Rutinas: Gestión de plantillas, botón "Crear Rutina" y selector de modo
+   (Rápida / Normal / Intensa).
+3. Entrenamiento Activo: Vista dedicada a la sesión en curso con temporizador
+   persistente, referencia histórica, sustitución en vivo y enlace de técnica.
+4. Historial y Progreso: Calendario de actividad, registros de estado físico y
+   gráficas de sobrecarga progresiva.
+5. Catálogo de Ejercicios: Buscador con filtros por grupo muscular, patrón de
+   movimiento, equipo y nivel de demanda lumbar/agarre.
+6. Ajustes / Personalización: Selector de color de acento dinámico, unidad de
+   peso (`kg`/`lb`), preferencias de búsqueda de video y gestión de respaldo.
+
+9. PLAN DE ENTREGA INCREMENTAL (HITOS DE DESARROLLO)
+--------------------------------------------------------------------------------
+Hito 1 — Núcleo de Dominio y Lógica Pura:
+  - Definir `types.ts` con `schemaVersion` y soporte para visuales/videos.
+  - Crear catálogo base curado (`exercises.json`, mínimo 40 ejercicios).
+  - Implementar `intensityEngine.ts`, `videoHelper.ts` y el motor de validación
+    de fatiga / solapamiento con pruebas unitarias.
+
+Hito 2 — Persistencia Offline y Flujo Principal de Gimnasio:
+  - Configurar Dexie.js (`db.ts`), inicialización del catálogo, tema dinámico
+    CSS y módulo de Exportar / Importar JSON.
+  - Construir la pantalla de Entrenamiento Activo completa (temporizador por
+    timestamp, Wake Lock, AudioContext, referencia histórica, mapa SVG y
+    sustitución en vivo).
+
+Hito 3 — Gestión de Rutinas, Analítica y Empaquetado PWA:
+  - Construir el Dashboard, el Constructor de Rutinas con alertas de fatiga, el
+    chequeo de estado físico y las gráficas de progreso con Recharts.
+  - Configurar `vite-plugin-pwa` (`manifest.webmanifest`, íconos, precaching) y
+    verificar despliegue estático 100 % offline para Vercel.
+================================================================================

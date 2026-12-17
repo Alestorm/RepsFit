@@ -1,0 +1,2608 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "1.2.0",
+  "exercises": [
+    {
+      "id": "press-plano-barra",
+      "nombre": "Press plano con barra",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros",
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "press-plano-mancuernas",
+        "press-plano-maquina",
+        "press-plano-smith",
+        "flexiones-estrictas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Retrae y deprime las escápulas apoyando firme la espalda alta en el banco.",
+          "Baja la barra con control hasta la línea media del pecho con codos a ~45°.",
+          "Empuja hacia arriba y ligeramente atrás manteniendo los pies fijos en el suelo."
+        ]
+      }
+    },
+    {
+      "id": "press-plano-mancuernas",
+      "nombre": "Press plano con mancuernas",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros",
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "press-plano-barra",
+        "press-plano-maquina",
+        "flexiones-estrictas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén escápulas retraídas y muñecas neutras alineadas sobre los codos.",
+          "Desciende hasta sentir estiramiento cómodo del pectoral sin perder tensión.",
+          "Empuja en arco suave convergiendo sin chocar las mancuernas arriba."
+        ]
+      }
+    },
+    {
+      "id": "press-plano-maquina",
+      "nombre": "Press plano en máquina guiada",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros",
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "press-plano-mancuernas",
+        "press-plano-barra",
+        "flexiones-estrictas",
+        "press-plano-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ajusta el asiento para que los agarres queden a la altura del pectoral medio.",
+          "Pega espalda alta y cabeza al respaldo durante todo el recorrido.",
+          "Controla la bajada 2 segundos y evita bloquear los codos al extender."
+        ]
+      }
+    },
+    {
+      "id": "press-plano-smith",
+      "nombre": "Press plano en máquina Smith",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros",
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Máquina Smith",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "press-plano-barra",
+        "press-plano-mancuernas",
+        "press-plano-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Coloca el banco para que la barra baje alineada sobre el pecho medio.",
+          "Fija los topes de seguridad justo por debajo de tu punto más bajo.",
+          "Mantén codos ligeramente metidos y desciende con control hasta el pectoral."
+        ]
+      }
+    },
+    {
+      "id": "press-inclinado-mancuernas",
+      "nombre": "Press inclinado con mancuernas (30°)",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros",
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "press-inclinado-barra",
+        "press-inclinado-smith",
+        "press-inclinado-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Inclina el banco a 30° para priorizar el haz clavicular sin cargar el hombro.",
+          "Baja las mancuernas a los lados de la parte superior del pecho abriendo el codo a ~45°.",
+          "Empuja verticalmente manteniendo los hombros pegados atrás contra el banco."
+        ]
+      }
+    },
+    {
+      "id": "press-inclinado-barra",
+      "nombre": "Press inclinado con barra (30°)",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros",
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "press-inclinado-mancuernas",
+        "press-inclinado-smith",
+        "press-inclinado-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ajusta el banco a 30° y retrae escápulas antes de descolgar la barra.",
+          "Baja con control hacia 2–3 dedos bajo la clavícula con codos a ~45°.",
+          "Empuja en línea recta vertical sin despegar glúteos ni hombros del banco."
+        ]
+      }
+    },
+    {
+      "id": "press-inclinado-smith",
+      "nombre": "Press inclinado en máquina Smith",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros",
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Máquina Smith",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "press-inclinado-mancuernas",
+        "press-inclinado-barra",
+        "press-inclinado-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ajusta el banco a ~30° alineando la barra a 2–3 dedos bajo la clavícula.",
+          "Mantén los antebrazos perpendiculares al suelo en la parte inferior.",
+          "Baja con pausa breve sobre el pecho y empuja sin despegar las escápulas."
+        ]
+      }
+    },
+    {
+      "id": "press-inclinado-maquina",
+      "nombre": "Press inclinado en máquina guiada",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros",
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "press-inclinado-mancuernas",
+        "press-inclinado-barra",
+        "press-inclinado-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Posiciona el asiento de modo que el empuje salga a la altura clavicular.",
+          "Mantén el pecho elevado y los hombros lejos de las orejas.",
+          "Aplica una fase excéntrica lenta aprovechando la estabilidad guiada."
+        ]
+      }
+    },
+    {
+      "id": "fondos-pecho",
+      "nombre": "Fondos en paralelas (pecho, torso inclinado)",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Tríceps",
+        "Hombros"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "press-plano-maquina",
+        "press-plano-mancuernas",
+        "flexiones-estrictas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Inclina el torso hacia delante ~25–30° con barbilla recogida y pies atrás.",
+          "Baja hasta un estiramiento controlado sin que el hombro gire hacia delante.",
+          "Empuja pensando en juntar los codos hacia dentro para enfatizar el pectoral."
+        ]
+      }
+    },
+    {
+      "id": "flexiones-estrictas",
+      "nombre": "Flexiones estrictas (o lastradas)",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Tríceps",
+        "Hombros",
+        "Abdomen"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "press-plano-mancuernas",
+        "press-plano-maquina",
+        "fondos-pecho"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Alinea cabeza, tronco y cadera apretando glúteos y abdomen durante toda la serie.",
+          "Mantén codos a ~45° del torso y baja hasta rozar el pecho con el suelo.",
+          "Empuja completo hasta protraer ligeramente las escápulas al final."
+        ]
+      }
+    },
+    {
+      "id": "cruces-polea-media",
+      "nombre": "Cruces en polea (altura media)",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "aperturas-mancuernas",
+        "peck-deck"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Coloca un pie delante para estabilizar el torso con una ligera inclinación.",
+          "Mantén un ángulo fijo y leve en los codos durante todo el movimiento.",
+          "Cierra buscando aproximar los bíceps frente al pecho y abre hasta máximo estiramiento."
+        ]
+      }
+    },
+    {
+      "id": "peck-deck",
+      "nombre": "Peck Deck / Mariposa",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "aperturas-mancuernas",
+        "cruces-polea-media"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Regula el asiento para que los brazos queden paralelos al suelo al nivel del pecho.",
+          "Pega los hombros al respaldo y evita encogerlos hacia el cuello.",
+          "Aprieta 1 segundo en el centro y controla el regreso sin golpear las placas."
+        ]
+      }
+    },
+    {
+      "id": "aperturas-mancuernas",
+      "nombre": "Aperturas con mancuernas (banco plano/inclinado)",
+      "grupoPrincipal": "Pecho",
+      "gruposSecundarios": [
+        "Hombros"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "cruces-polea-media",
+        "peck-deck"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén ligera flexión fija en los codos y palmas enfrentadas durante el arco.",
+          "Abre con control solo hasta sentir buen estiramiento pectoral sin forzar el hombro.",
+          "Sube aproximando los bíceps y detente antes de perder tensión arriba."
+        ]
+      }
+    },
+    {
+      "id": "dominadas-pronas",
+      "nombre": "Dominadas pronas (o lastradas)",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Bíceps",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Tirón vertical",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "jalon-pecho-polea",
+        "jalon-pecho-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Agarra un poco más ancho que los hombros y parte de extensión completa de brazos.",
+          "Inicia deprimiendo las escápulas y dirige los codos hacia los bolsillos.",
+          "Sube hasta que la barbilla supere la barra sin balancear la cadera."
+        ]
+      }
+    },
+    {
+      "id": "jalon-pecho-polea",
+      "nombre": "Jalón al pecho en polea (prono/neutro)",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Bíceps",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Tirón vertical",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "dominadas-pronas",
+        "jalon-pecho-maquina",
+        "pullover-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Asegura los muslos firmes bajo el rodillo y mantén el torso casi vertical.",
+          "Lleva la barra hacia la parte alta del pecho tirando con los codos abajo.",
+          "Extiende los brazos por completo arriba para estirar bien el dorsal."
+        ]
+      }
+    },
+    {
+      "id": "jalon-pecho-maquina",
+      "nombre": "Jalón en máquina guiada",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Bíceps"
+      ],
+      "patronMovimiento": "Tirón vertical",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "dominadas-pronas",
+        "jalon-pecho-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ajusta el soporte de piernas y mantén el pecho erguido frente al apoyo.",
+          "Tira con trayectoria limpia llevando los codos cerca de los costados.",
+          "Pausa brevemente abajo y devuelve el peso con control total."
+        ]
+      }
+    },
+    {
+      "id": "pullover-polea",
+      "nombre": "Pullover en polea (cuerda/barra)",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Abdomen"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "pullover-mancuerna",
+        "dominadas-pronas",
+        "jalon-pecho-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Da un paso atrás e inclina el torso ligeramente manteniendo el core firme.",
+          "Con brazos semirrígidos, barre en arco desde arriba hasta los muslos.",
+          "Evita doblar los codos en exceso para no convertirlo en extensión de tríceps."
+        ]
+      }
+    },
+    {
+      "id": "pullover-mancuerna",
+      "nombre": "Pullover con mancuerna en banco",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Pecho",
+        "Abdomen"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "pullover-polea",
+        "jalon-pecho-polea",
+        "dominadas-pronas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya espalda alta en el banco con glúteos estables y abdomen apretado.",
+          "Lleva la mancuerna atrás por encima de la cabeza con codos semiflexionados.",
+          "Regresa tirando desde el dorsal y detente antes de perder tensión sobre el pecho."
+        ]
+      }
+    },
+    {
+      "id": "remo-pecho-apoyado-maquina",
+      "nombre": "Remo con pecho apoyado en máquina",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Bíceps",
+        "Hombros"
+      ],
+      "patronMovimiento": "Tirón horizontal",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "remo-pecho-apoyado-mancuernas",
+        "remo-unilateral-mancuerna",
+        "remo-sentado-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya todo el esternón en la almohadilla para eliminar impulso lumbar.",
+          "Deja que las escápulas se estiren hacia delante al inicio de cada repetición.",
+          "Tira llevando los codos atrás y junta escápulas 1 segundo al final."
+        ]
+      }
+    },
+    {
+      "id": "remo-pecho-apoyado-mancuernas",
+      "nombre": "Remo pecho apoyado en banco inclinado",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Bíceps",
+        "Hombros",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Tirón horizontal",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "remo-pecho-apoyado-maquina",
+        "remo-unilateral-mancuerna",
+        "remo-invertido"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Recuesta el pecho en un banco a 30–45° dejando los brazos colgar verticales.",
+          "Sube los codos pegados al cuerpo (dorsal) o a 45° (espalda alta).",
+          "Evita despegar el pecho del banco al final del tirón."
+        ]
+      }
+    },
+    {
+      "id": "remo-barra-inclinado",
+      "nombre": "Remo con barra inclinado",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Bíceps",
+        "Hombros",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Tirón horizontal",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Alta",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "remo-pecho-apoyado-maquina",
+        "remo-pecho-apoyado-mancuernas",
+        "remo-sentado-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Bisagra de cadera firme con columna neutra y torso inclinado ~45°.",
+          "Aprieta el abdomen antes de tirar la barra hacia el ombligo/esternón bajo.",
+          "Baja la barra con control evitando rebotar con la espalda baja."
+        ]
+      }
+    },
+    {
+      "id": "remo-sentado-polea",
+      "nombre": "Remo sentado en polea (Gironda)",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Bíceps",
+        "Hombros",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Tirón horizontal",
+      "equipo": "Polea",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "remo-unilateral-mancuerna",
+        "remo-pecho-apoyado-mancuernas",
+        "remo-invertido",
+        "remo-pecho-apoyado-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén el torso erguido y las rodillas ligeramente flexionadas.",
+          "Permite una ligera protracción escapular al frente sin redondear la zona lumbar.",
+          "Lleva el agarre hacia el abdomen bajo manteniendo los hombros bajos."
+        ]
+      }
+    },
+    {
+      "id": "remo-unilateral-mancuerna",
+      "nombre": "Remo unilateral con mancuerna",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Bíceps",
+        "Hombros",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Tirón horizontal",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "remo-sentado-polea",
+        "remo-pecho-apoyado-mancuernas",
+        "remo-pecho-apoyado-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Estabiliza mano libre y tronco firme evitando rotar en exceso la columna.",
+          "Tira en arco llevando la mancuerna hacia la cadera del mismo lado.",
+          "Extiende por completo el hombro abajo para maximizar el estiramiento dorsal."
+        ]
+      }
+    },
+    {
+      "id": "remo-invertido",
+      "nombre": "Remo invertido / australiano",
+      "grupoPrincipal": "Espalda",
+      "gruposSecundarios": [
+        "Bíceps",
+        "Hombros",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Tirón horizontal",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "remo-pecho-apoyado-maquina",
+        "remo-unilateral-mancuerna",
+        "remo-sentado-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén cuerpo recto apretando glúteos y abdomen bajo la barra.",
+          "Lleva el pecho hacia la barra retrayendo escápulas con fuerza.",
+          "Ajusta la altura de la barra o flexión de rodillas para graduar la dificultad."
+        ]
+      }
+    },
+    {
+      "id": "press-militar-barra",
+      "nombre": "Press militar de pie con barra",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [
+        "Tríceps",
+        "Abdomen"
+      ],
+      "patronMovimiento": "Empuje vertical",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Alta",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "press-hombro-mancuernas",
+        "press-hombro-maquina",
+        "press-hombro-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Contrae glúteos y abdomen para evitar arquear la zona lumbar.",
+          "Empuja la barra recta sobre la cabeza metiendo ligeramente el torso al final.",
+          "Mantén antebrazos verticales y codos ligeramente al frente al inicio."
+        ]
+      }
+    },
+    {
+      "id": "press-hombro-mancuernas",
+      "nombre": "Press de hombro sentado con mancuernas",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje vertical",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "press-hombro-maquina",
+        "press-hombro-smith",
+        "press-militar-barra",
+        "flexiones-pica"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Usa el respaldo casi vertical (~75–85°) con la espalda apoyada.",
+          "Coloca los codos en plano escapular (~30° hacia delante, no abiertos del todo).",
+          "Baja hasta la altura de las orejas/hombros y sube controlado sin chocar pesas."
+        ]
+      }
+    },
+    {
+      "id": "press-hombro-maquina",
+      "nombre": "Press de hombro en máquina guiada",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje vertical",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "press-hombro-mancuernas",
+        "press-militar-barra",
+        "press-hombro-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Regula el asiento para arrancar con los agarres a la altura de la barbilla/hombros.",
+          "Mantén espalda alta pegada al respaldo durante todo el empuje.",
+          "Controla el descenso hasta justo antes de descansar las placas."
+        ]
+      }
+    },
+    {
+      "id": "press-hombro-smith",
+      "nombre": "Press de hombro en máquina Smith (sentado)",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [
+        "Tríceps"
+      ],
+      "patronMovimiento": "Empuje vertical",
+      "equipo": "Máquina Smith",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "press-hombro-mancuernas",
+        "press-militar-barra",
+        "press-hombro-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Posiciona el banco para que la barra baje frente a la cara hacia la clavícula.",
+          "Mantén muñecas neutras y codos directamente bajo la barra.",
+          "Aprieta el abdomen para no separar la espalda baja del respaldo."
+        ]
+      }
+    },
+    {
+      "id": "flexiones-pica",
+      "nombre": "Flexiones en pica (Pike Push-up)",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [
+        "Tríceps",
+        "Pecho"
+      ],
+      "patronMovimiento": "Empuje vertical",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "press-hombro-mancuernas",
+        "press-hombro-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Eleva la cadera formando una V invertida con piernas casi rectas.",
+          "Baja la cabeza hacia delante de las manos formando un trípode.",
+          "Empuja diagonalmente atrás hacia la posición inicial."
+        ]
+      }
+    },
+    {
+      "id": "elevaciones-laterales-polea",
+      "nombre": "Elevaciones laterales en polea",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "elevaciones-laterales-mancuernas",
+        "elevaciones-laterales-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ubica la polea a la altura de la muñeca o muslo para tensión desde el estiramiento.",
+          "Eleva el brazo en plano escapular (~20–30° al frente) pensando en empujar la pared.",
+          "Evita encoger el trapecio y frena la bajada hasta cruzar levemente frente al cuerpo."
+        ]
+      }
+    },
+    {
+      "id": "elevaciones-laterales-maquina",
+      "nombre": "Elevaciones laterales en máquina guiada",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "elevaciones-laterales-mancuernas",
+        "elevaciones-laterales-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Alinea el eje de la máquina con la articulación de tu hombro.",
+          "Inicia la fuerza desde el codo apoyado en el cojín, no desde el trapecio.",
+          "Llega hasta paralelo al suelo y baja con pausa de control."
+        ]
+      }
+    },
+    {
+      "id": "elevaciones-laterales-mancuernas",
+      "nombre": "Elevaciones laterales con mancuernas",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "elevaciones-laterales-polea",
+        "elevaciones-laterales-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Inclina muy ligeramente el torso hacia delante y evita balancear la cadera.",
+          "Eleva guiando con los codos y muñecas alineadas hasta la altura del hombro.",
+          "Desciende lento resistiendo la gravedad sin dejar caer las mancuernas."
+        ]
+      }
+    },
+    {
+      "id": "pajaros-maquina",
+      "nombre": "Pájaros en máquina (Peck Deck inverso)",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [
+        "Espalda"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "pajaros-mancuernas",
+        "face-pull-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya el pecho firme contra el respaldo con manos a la altura de los hombros.",
+          "Abre los brazos empujando hacia atrás con los codos sin juntar de golpe escápulas.",
+          "Mantén el cuello relajado y controla todo el retorno."
+        ]
+      }
+    },
+    {
+      "id": "face-pull-polea",
+      "nombre": "Face Pull en polea",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [
+        "Espalda"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "pajaros-mancuernas",
+        "pajaros-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Coloca la cuerda a la altura de la frente y sujeta con agarre neutro.",
+          "Tira separando las manos hacia las orejas haciendo rotación externa de hombros.",
+          "Pausa 1 segundo atrás sin arquear la espalda baja."
+        ]
+      }
+    },
+    {
+      "id": "pajaros-mancuernas",
+      "nombre": "Pájaros con mancuernas (pecho apoyado)",
+      "grupoPrincipal": "Hombros",
+      "gruposSecundarios": [
+        "Espalda"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "pajaros-maquina",
+        "face-pull-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya el pecho en un banco inclinado para no compensar con impulso.",
+          "Abre en arco lateral con codos casi rectos dirigiendo las manos hacia afuera.",
+          "Usa cargas moderadas para mantener la tensión en el deltoide posterior."
+        ]
+      }
+    },
+    {
+      "id": "curl-inclinado-mancuernas",
+      "nombre": "Curl inclinado con mancuernas",
+      "grupoPrincipal": "Bíceps",
+      "gruposSecundarios": [
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "curl-polea-baja",
+        "curl-barra",
+        "curl-predicador-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ajusta el banco a 45–60° y deja los codos apuntando abajo detrás del torso.",
+          "Flexiona con supinación sin adelantar el codo ni despegar la cabeza.",
+          "Extiende por completo abajo para aprovechar el estiramiento de la cabeza larga."
+        ]
+      }
+    },
+    {
+      "id": "curl-polea-baja",
+      "nombre": "Curl en polea baja (frontal o de espaldas)",
+      "grupoPrincipal": "Bíceps",
+      "gruposSecundarios": [
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "curl-barra",
+        "curl-inclinado-mancuernas",
+        "curl-predicador-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Da un paso adelante si trabajas de espaldas para cargar el bíceps en estiramiento.",
+          "Fija los codos junto al cuerpo y sube hasta flexión completa.",
+          "Mantén tensión constante evitando que la polea tire de los hombros."
+        ]
+      }
+    },
+    {
+      "id": "curl-predicador-maquina",
+      "nombre": "Curl predicador en máquina guiada",
+      "grupoPrincipal": "Bíceps",
+      "gruposSecundarios": [
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "curl-barra",
+        "curl-inclinado-mancuernas",
+        "curl-polea-baja"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Alinea las axilas sobre el borde superior del apoyo y fija los tríceps.",
+          "Baja con control evitando extender de golpe en el fondo.",
+          "Sube sin levantar los codos ni inclinarte hacia atrás."
+        ]
+      }
+    },
+    {
+      "id": "curl-barra",
+      "nombre": "Curl con barra (Z o recta)",
+      "grupoPrincipal": "Bíceps",
+      "gruposSecundarios": [
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "curl-inclinado-mancuernas",
+        "curl-polea-baja",
+        "curl-predicador-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ponte erguido con glúteos firmes y codos pegados a los costados.",
+          "Evita impulsarte con la zona lumbar en la subida.",
+          "Baja en 2–3 segundos hasta casi extender por completo el brazo."
+        ]
+      }
+    },
+    {
+      "id": "dominadas-supinas",
+      "nombre": "Dominadas supinas (Chin-ups)",
+      "grupoPrincipal": "Bíceps",
+      "gruposSecundarios": [
+        "Espalda",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Tirón vertical",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "curl-barra",
+        "curl-inclinado-mancuernas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Agarre supino al ancho de los hombros partiendo de brazos extendidos.",
+          "Sube acercando el pecho a la barra manteniendo el cuerpo compacto.",
+          "Controla la fase negativa para maximizar estímulo en bíceps."
+        ]
+      }
+    },
+    {
+      "id": "curl-martillo-mancuernas",
+      "nombre": "Curl martillo con mancuernas",
+      "grupoPrincipal": "Bíceps",
+      "gruposSecundarios": [
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "curl-martillo-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén palmas enfrentadas (agarre neutro) durante todo el recorrido.",
+          "Estabiliza los codos junto a las costillas sin balancear el tronco.",
+          "Controla la bajada para trabajar braquial y braquiorradial."
+        ]
+      }
+    },
+    {
+      "id": "curl-martillo-polea",
+      "nombre": "Curl martillo con cuerda en polea",
+      "grupoPrincipal": "Bíceps",
+      "gruposSecundarios": [
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "curl-martillo-mancuernas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Sujeta la cuerda con agarre neutro manteniendo hombros bajos.",
+          "Flexiona hasta arriba manteniendo ligera separación al final.",
+          "No descanses la tensión entre repeticiones abajo."
+        ]
+      }
+    },
+    {
+      "id": "extension-triceps-cabeza-polea",
+      "nombre": "Extensión sobre la cabeza en polea (cuerda)",
+      "grupoPrincipal": "Tríceps",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "extension-triceps-cabeza-mancuerna",
+        "press-frances-barra-z",
+        "press-frances-mancuernas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Da la espalda a la polea con un pie adelante y el torso ligeramente inclinado.",
+          "Mantén los codos fijos cerca de la cabeza dejando que el antebrazo baje del todo.",
+          "Extiende por completo sin hiperextender la zona lumbar."
+        ]
+      }
+    },
+    {
+      "id": "press-frances-barra-z",
+      "nombre": "Press francés con barra Z (acostado)",
+      "grupoPrincipal": "Tríceps",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "press-frances-mancuernas",
+        "extension-triceps-cabeza-mancuerna",
+        "extension-triceps-cabeza-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Inclina los brazos ligeramente atrás hacia la cabecera para sostener tensión arriba.",
+          "Flexiona solo los codos bajando la barra detrás de la frente/coronilla.",
+          "Evita abrir los codos en exceso al empujar de vuelta."
+        ]
+      }
+    },
+    {
+      "id": "press-frances-mancuernas",
+      "nombre": "Press francés con mancuernas (acostado)",
+      "grupoPrincipal": "Tríceps",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "press-frances-barra-z",
+        "extension-triceps-cabeza-mancuerna",
+        "extension-triceps-cabeza-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Sujeta las mancuernas con agarre neutro inclinando ligeramente los brazos atrás.",
+          "Flexiona solo los codos bajando junto a los lados de la cabeza con control.",
+          "Extiende firme manteniendo ambos codos estables sin abrirlos hacia afuera."
+        ]
+      }
+    },
+    {
+      "id": "extension-triceps-cabeza-mancuerna",
+      "nombre": "Extensión sobre la cabeza con mancuerna",
+      "grupoPrincipal": "Tríceps",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "extension-triceps-cabeza-polea",
+        "press-frances-mancuernas",
+        "press-frances-barra-z"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Sujeta la mancuerna firme con ambas manos o unilateralmente con espalda estable.",
+          "Baja profundo detrás de la cabeza manteniendo los codos apuntando arriba.",
+          "Aprieta el abdomen para no arquear las costillas al extender."
+        ]
+      }
+    },
+    {
+      "id": "extension-triceps-polea",
+      "nombre": "Extensión de tríceps en polea (barra/cuerda)",
+      "grupoPrincipal": "Tríceps",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "extension-triceps-cabeza-mancuerna",
+        "press-frances-mancuernas",
+        "fondos-triceps",
+        "extension-triceps-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Fija los hombros abajo y mantén los codos clavados a los costados.",
+          "Extiende hasta bloquear suavemente abajo controlando la subida.",
+          "Inclina ligeramente el torso para dar espacio al recorrido."
+        ]
+      }
+    },
+    {
+      "id": "extension-triceps-maquina",
+      "nombre": "Extensión de tríceps en máquina guiada",
+      "grupoPrincipal": "Tríceps",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "press-frances-mancuernas",
+        "fondos-triceps",
+        "extension-triceps-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ajusta el asiento para que los codos coincidan con el eje de giro.",
+          "Mantén la espalda fija y empuja únicamente extendiendo el codo.",
+          "Controla el regreso hasta la máxima flexión cómoda."
+        ]
+      }
+    },
+    {
+      "id": "press-cerrado-smith",
+      "nombre": "Press agarre cerrado en máquina Smith",
+      "grupoPrincipal": "Tríceps",
+      "gruposSecundarios": [
+        "Pecho",
+        "Hombros"
+      ],
+      "patronMovimiento": "Empuje horizontal",
+      "equipo": "Máquina Smith",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "fondos-triceps",
+        "extension-triceps-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Usa agarre al ancho de los hombros (no demasiado junto para proteger muñecas).",
+          "Baja la barra hacia el pecho inferior manteniendo codos cerca del torso.",
+          "Empuja firme enfocando la extensión del codo."
+        ]
+      }
+    },
+    {
+      "id": "fondos-triceps",
+      "nombre": "Fondos en paralelas (tríceps, torso erguido)",
+      "grupoPrincipal": "Tríceps",
+      "gruposSecundarios": [
+        "Pecho",
+        "Hombros"
+      ],
+      "patronMovimiento": "Empuje vertical",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "press-cerrado-smith",
+        "extension-triceps-maquina",
+        "extension-triceps-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén el torso lo más vertical posible y codos pegados atrás.",
+          "Desciende hasta ~90° en el codo sin colapsar los hombros hacia las orejas.",
+          "Empuja extendiendo el brazo hasta la vertical completa."
+        ]
+      }
+    },
+    {
+      "id": "sentadilla-hack",
+      "nombre": "Sentadilla Hack en máquina",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [
+        "Glúteos"
+      ],
+      "patronMovimiento": "Sentadilla",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "sentadilla-trasera-barra",
+        "sentadilla-bulgara-mancuernas",
+        "prensa-45",
+        "sentadilla-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Pega espalda baja y glúteos al respaldo durante todo el descenso.",
+          "Coloca los pies bajos/medios en la plataforma para priorizar flexión de rodilla.",
+          "Baja profundo con control y empuja sin despegar los talones."
+        ]
+      }
+    },
+    {
+      "id": "prensa-45",
+      "nombre": "Prensa de piernas 45°",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [
+        "Glúteos",
+        "Isquiotibiales"
+      ],
+      "patronMovimiento": "Sentadilla",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "sentadilla-trasera-barra",
+        "sentadilla-bulgara-mancuernas",
+        "sentadilla-hack",
+        "sentadilla-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Agárrate firme a las asas para fijar la pelvis al asiento.",
+          "Baja hasta donde puedas mantener el sacro completamente apoyado (sin retroversión).",
+          "Sube controlando el movimiento y evita hiperextender/bloquear rodillas."
+        ]
+      }
+    },
+    {
+      "id": "sentadilla-trasera-barra",
+      "nombre": "Sentadilla trasera con barra libre",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [
+        "Glúteos",
+        "Abdomen"
+      ],
+      "patronMovimiento": "Sentadilla",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Alta",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "sentadilla-hack",
+        "prensa-45",
+        "sentadilla-smith",
+        "sentadilla-bulgara-mancuernas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Toma aire profundo al abdomen (bracing) antes de cada repetición.",
+          "Mantén la barra alineada sobre el mediopié bajando cadera y rodillas a la vez.",
+          "Empuja el suelo de forma uniforme sin dejar que las rodillas colapsen hacia dentro."
+        ]
+      }
+    },
+    {
+      "id": "sentadilla-smith",
+      "nombre": "Sentadilla en máquina Smith",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [
+        "Glúteos"
+      ],
+      "patronMovimiento": "Sentadilla",
+      "equipo": "Máquina Smith",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "sentadilla-trasera-barra",
+        "sentadilla-hack",
+        "prensa-45"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Adelanta ligeramente los pies para permitir bajar con torso más vertical.",
+          "Mantén el core compacto y usa los topes de seguridad.",
+          "Baja profundo enfocando la fuerza en los cuádriceps."
+        ]
+      }
+    },
+    {
+      "id": "sentadilla-goblet",
+      "nombre": "Sentadilla Goblet con mancuerna",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [
+        "Glúteos",
+        "Abdomen"
+      ],
+      "patronMovimiento": "Sentadilla",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "prensa-45",
+        "sentadilla-bulgara-corporal",
+        "sentadilla-trasera-barra"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Sujeta la mancuerna pegada al esternón manteniendo los codos dentro de las rodillas.",
+          "Desciende con torso erguido y peso repartido en toda la planta del pie.",
+          "Mantén tensión constante en abdomen y cuádriceps."
+        ]
+      }
+    },
+    {
+      "id": "sentadilla-bulgara-mancuernas",
+      "nombre": "Sentadilla búlgara con mancuernas",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [
+        "Glúteos",
+        "Isquiotibiales"
+      ],
+      "patronMovimiento": "Sentadilla",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "sentadilla-bulgara-smith",
+        "sentadilla-bulgara-corporal",
+        "zancadas-mancuernas",
+        "prensa-45"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya el empeine atrás solo para equilibrar; la carga va en la pierna delantera.",
+          "Con torso más erguido y paso corto enfatizas el cuádriceps.",
+          "Baja la rodilla trasera controlada evitando inclinarte de lado."
+        ]
+      }
+    },
+    {
+      "id": "sentadilla-bulgara-smith",
+      "nombre": "Sentadilla búlgara en máquina Smith",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [
+        "Glúteos"
+      ],
+      "patronMovimiento": "Sentadilla",
+      "equipo": "Máquina Smith",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "sentadilla-bulgara-mancuernas",
+        "sentadilla-bulgara-corporal",
+        "zancadas-mancuernas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Coloca el banco detrás a una distancia que mantenga la tibia delantera estable.",
+          "Usa los topes de seguridad para eliminar el factor de equilibrio lateral.",
+          "Baja profundo enfocando la fuerza en la pierna de apoyo delantera."
+        ]
+      }
+    },
+    {
+      "id": "sentadilla-bulgara-corporal",
+      "nombre": "Sentadilla búlgara (peso corporal)",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [
+        "Glúteos"
+      ],
+      "patronMovimiento": "Sentadilla",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "sentadilla-bulgara-mancuernas",
+        "sentadilla-sissy"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén el pie delantero firme y rodilla alineada con la punta del pie.",
+          "Usa una mano apoyada en pared/rack si necesitas estabilidad para exigir el músculo.",
+          "Aplica pausas breves abajo para compensar la menor carga externa."
+        ]
+      }
+    },
+    {
+      "id": "zancadas-mancuernas",
+      "nombre": "Zancadas estáticas o caminando (mancuernas)",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [
+        "Glúteos"
+      ],
+      "patronMovimiento": "Sentadilla",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "sentadilla-bulgara-mancuernas",
+        "zancada-atras-mancuernas",
+        "prensa-45"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Da zancadas controladas manteniendo el torso erguido para enfatizar cuádriceps.",
+          "Desciende hasta rozar con suavidad el suelo con la rodilla trasera.",
+          "Empuja con toda la planta del pie delantero sin colapsar la rodilla hacia dentro."
+        ]
+      }
+    },
+    {
+      "id": "extension-cuadriceps-maquina",
+      "nombre": "Extensión de cuádriceps en máquina",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "sentadilla-sissy",
+        "sentadilla-bulgara-corporal"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Alinea el eje de la máquina con la rodilla y el rodillo sobre el tobillo.",
+          "Sujétate fuerte a las asas para no despegar la cadera del asiento.",
+          "Pausa 1 segundo arriba en extensión completa y baja lento."
+        ]
+      }
+    },
+    {
+      "id": "sentadilla-sissy",
+      "nombre": "Sentadilla sissy (o asistida)",
+      "grupoPrincipal": "Cuádriceps",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "extension-cuadriceps-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén cadera totalmente extendida alineando rodillas, pelvis y hombros.",
+          "Desciende adelantando rodillas con control y agárrate a un soporte si es necesario.",
+          "Progresa el rango de profundidad gradualmente para cuidar tendones."
+        ]
+      }
+    },
+    {
+      "id": "rdl-barra",
+      "nombre": "Peso muerto rumano con barra (RDL)",
+      "grupoPrincipal": "Isquiotibiales",
+      "gruposSecundarios": [
+        "Glúteos",
+        "Espalda",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Bisagra de cadera",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Alta",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "rdl-mancuernas",
+        "rdl-smith",
+        "hiperextensiones-45",
+        "curl-femoral-sentado"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Inicia empujando la cadera atrás con rodillas semiflexionadas y fijas.",
+          "Desliza la barra pegada a muslos y espinillas manteniendo columna neutra.",
+          "Detén la bajada cuando la cadera deje de retroceder y sube extendiendo glúteos."
+        ]
+      }
+    },
+    {
+      "id": "rdl-mancuernas",
+      "nombre": "Peso muerto rumano con mancuernas",
+      "grupoPrincipal": "Isquiotibiales",
+      "gruposSecundarios": [
+        "Glúteos",
+        "Espalda",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Bisagra de cadera",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Alta",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "rdl-barra",
+        "rdl-smith",
+        "pull-through-polea",
+        "hiperextensiones-45"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén las mancuernas pegadas a las piernas y dorsales activados.",
+          "Evita mirar al techo; sigue una línea neutra con la mirada.",
+          "Aprieta fuerte el estiramiento de isquios antes de volver arriba."
+        ]
+      }
+    },
+    {
+      "id": "rdl-smith",
+      "nombre": "Peso muerto rumano en máquina Smith",
+      "grupoPrincipal": "Isquiotibiales",
+      "gruposSecundarios": [
+        "Glúteos",
+        "Espalda",
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Bisagra de cadera",
+      "equipo": "Máquina Smith",
+      "demandaLumbar": "Alta",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "rdl-barra",
+        "rdl-mancuernas",
+        "hiperextensiones-45"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Configura los topes de seguridad justo por debajo de tu profundidad activa.",
+          "Retrocede la cadera manteniendo la barra rozando las piernas en línea recta.",
+          "Sube controlando la bisagra sin hiperextender la zona lumbar arriba."
+        ]
+      }
+    },
+    {
+      "id": "pull-through-polea",
+      "nombre": "Pull-through en polea",
+      "grupoPrincipal": "Isquiotibiales",
+      "gruposSecundarios": [
+        "Glúteos"
+      ],
+      "patronMovimiento": "Bisagra de cadera",
+      "equipo": "Polea",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "hiperextensiones-45",
+        "rdl-mancuernas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Coloca la polea abajo, da pasos al frente y sujeta la cuerda entre las piernas.",
+          "Deja que el cable lleve tu cadera hacia atrás con espalda recta.",
+          "Empuja la cadera al frente apretando glúteos sin tirar con los brazos."
+        ]
+      }
+    },
+    {
+      "id": "hiperextensiones-45",
+      "nombre": "Hiperextensiones 45° (énfasis femoral/glúteo)",
+      "grupoPrincipal": "Isquiotibiales",
+      "gruposSecundarios": [
+        "Glúteos"
+      ],
+      "patronMovimiento": "Bisagra de cadera",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "pull-through-polea",
+        "rdl-mancuernas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ajusta la almohadilla por debajo del pliegue de la cadera para permitir bisagra.",
+          "Baja con control sintiendo tensión en isquiotibiales y glúteos.",
+          "Sube hasta alinear torso y piernas sin arquearte de más hacia atrás."
+        ]
+      }
+    },
+    {
+      "id": "curl-femoral-sentado",
+      "nombre": "Curl femoral sentado en máquina",
+      "grupoPrincipal": "Isquiotibiales",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "curl-nordico",
+        "rdl-mancuernas",
+        "curl-femoral-tumbado",
+        "curl-femoral-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ajusta la almohadilla sobre los muslos firme para fijar la cadera flexionada.",
+          "Alinea las rodillas con el eje de rotación de la máquina.",
+          "Flexiona completo hasta abajo y regresa lento manteniendo el estiramiento."
+        ]
+      }
+    },
+    {
+      "id": "curl-femoral-tumbado",
+      "nombre": "Curl femoral tumbado en máquina",
+      "grupoPrincipal": "Isquiotibiales",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "curl-nordico",
+        "rdl-mancuernas",
+        "curl-femoral-sentado",
+        "curl-femoral-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén la pelvis pegada contra el banco sin levantar el glúteo al subir.",
+          "Coloca el rodillo justo por encima del talón de Aquiles.",
+          "Controla la fase negativa hasta extender casi por completo las piernas."
+        ]
+      }
+    },
+    {
+      "id": "curl-femoral-polea",
+      "nombre": "Curl femoral en polea baja (tobillera)",
+      "grupoPrincipal": "Isquiotibiales",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "curl-nordico",
+        "curl-femoral-sentado",
+        "curl-femoral-tumbado"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Estabiliza el tronco sujetándote a la estructura de la polea.",
+          "Mantén ambos muslos paralelos y flexiona únicamente la rodilla.",
+          "Aprieta 1 segundo arriba antes de volver de forma controlada."
+        ]
+      }
+    },
+    {
+      "id": "curl-nordico",
+      "nombre": "Curl nórdico (o excéntrico asistido)",
+      "grupoPrincipal": "Isquiotibiales",
+      "gruposSecundarios": [
+        "Glúteos"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "curl-femoral-tumbado",
+        "curl-femoral-sentado"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Fija los tobillos y mantén línea recta desde las rodillas hasta los hombros.",
+          "Desciende lo más lento posible frenando con los isquiotibiales.",
+          "Ayúdate ligeramente con las manos en el suelo para regresar si hace falta."
+        ]
+      }
+    },
+    {
+      "id": "hip-thrust-barra",
+      "nombre": "Hip Thrust con barra libre",
+      "grupoPrincipal": "Glúteos",
+      "gruposSecundarios": [
+        "Isquiotibiales",
+        "Cuádriceps"
+      ],
+      "patronMovimiento": "Empuje de cadera",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Alta",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "puente-gluteo-mancuerna",
+        "hip-thrust-maquina",
+        "hip-thrust-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya el borde inferior de las escápulas en el banco con almohadilla en la barra.",
+          "Coloca los talones para que las espinillas queden verticales arriba.",
+          "Mantén barbilla recogida y empuja sin hiperextender la zona lumbar."
+        ]
+      }
+    },
+    {
+      "id": "hip-thrust-maquina",
+      "nombre": "Hip Thrust en máquina guiada",
+      "grupoPrincipal": "Glúteos",
+      "gruposSecundarios": [
+        "Isquiotibiales"
+      ],
+      "patronMovimiento": "Empuje de cadera",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "puente-gluteo-mancuerna",
+        "hip-thrust-barra",
+        "hip-thrust-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Asegura el cinturón o rodillo sobre los pliegues de la cadera.",
+          "Empuja con todo el pie buscando retroversión pélvica arriba.",
+          "Sostén 1 segundo la contracción máxima y desciende controlado."
+        ]
+      }
+    },
+    {
+      "id": "hip-thrust-smith",
+      "nombre": "Hip Thrust en máquina Smith",
+      "grupoPrincipal": "Glúteos",
+      "gruposSecundarios": [
+        "Isquiotibiales"
+      ],
+      "patronMovimiento": "Empuje de cadera",
+      "equipo": "Máquina Smith",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "puente-gluteo-mancuerna",
+        "hip-thrust-barra",
+        "hip-thrust-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Usa almohadilla gruesa y fija el banco contra la parte posterior de la Smith.",
+          "Asegura que los pies permitan un ángulo de ~90° en rodillas al subir.",
+          "Realiza la extensión moviendo solo la cadera y manteniendo costillas abajo."
+        ]
+      }
+    },
+    {
+      "id": "puente-gluteo-mancuerna",
+      "nombre": "Puente de glúteo con mancuerna",
+      "grupoPrincipal": "Glúteos",
+      "gruposSecundarios": [
+        "Isquiotibiales"
+      ],
+      "patronMovimiento": "Empuje de cadera",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "hip-thrust-maquina",
+        "hip-thrust-barra",
+        "puente-gluteo-unilateral"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Acuéstate boca arriba con espalda completa en el suelo y mancuerna en cadera.",
+          "Empuja con los talones apretando glúteos fuerte en el punto alto.",
+          "Evita despegar las costillas ni arquearte de la zona lumbar."
+        ]
+      }
+    },
+    {
+      "id": "puente-gluteo-unilateral",
+      "nombre": "Puente de glúteo unilateral (peso corporal)",
+      "grupoPrincipal": "Glúteos",
+      "gruposSecundarios": [
+        "Isquiotibiales"
+      ],
+      "patronMovimiento": "Empuje de cadera",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "puente-gluteo-mancuerna",
+        "patada-gluteo-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Eleva una pierna hacia el pecho y empuja firme desde el talón de apoyo.",
+          "Mantén ambas caderas niveladas sin rotar la pelvis.",
+          "Realiza una pausa de 1–2 segundos arriba en cada repetición."
+        ]
+      }
+    },
+    {
+      "id": "zancada-atras-mancuernas",
+      "nombre": "Zancada atrás (step-back) con mancuernas",
+      "grupoPrincipal": "Glúteos",
+      "gruposSecundarios": [
+        "Cuádriceps",
+        "Isquiotibiales"
+      ],
+      "patronMovimiento": "Sentadilla",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "sentadilla-bulgara-mancuernas",
+        "zancadas-mancuernas",
+        "hip-thrust-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Da un paso largo hacia atrás inclinando levemente el torso al frente.",
+          "Carga el peso sobre el pie delantero dejando que el talón empuje al subir.",
+          "Mantén control lateral de la rodilla para estabilizar la cadera."
+        ]
+      }
+    },
+    {
+      "id": "patada-gluteo-polea",
+      "nombre": "Patada de glúteo en polea baja",
+      "grupoPrincipal": "Glúteos",
+      "gruposSecundarios": [
+        "Isquiotibiales"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "puente-gluteo-unilateral",
+        "puente-gluteo-mancuerna"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Fija la tobillera abajo, inclina el torso ~30° sujetándote a la torre.",
+          "Lleva la pierna hacia atrás y ligeramente afuera apretando el glúteo.",
+          "Evita arquear la zona lumbar al llegar al punto más alto."
+        ]
+      }
+    },
+    {
+      "id": "abduccion-cadera-maquina",
+      "nombre": "Abducción de cadera en máquina",
+      "grupoPrincipal": "Glúteos",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "abduccion-cadera-corporal",
+        "abduccion-cadera-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Siéntate con torso firme (o ligeramente inclinado al frente para glúteo superior).",
+          "Abre empujando con la cara externa de los muslos y pausa 1 segundo.",
+          "Controla el cierre sin dejar que las placas choquen."
+        ]
+      }
+    },
+    {
+      "id": "abduccion-cadera-polea",
+      "nombre": "Abducción lateral de cadera en polea",
+      "grupoPrincipal": "Glúteos",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "abduccion-cadera-corporal",
+        "abduccion-cadera-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Sujétate a la torre y fija la tobillera en la pierna exterior.",
+          "Lleva la pierna hacia fuera y ligeramente atrás sin inclinar el torso.",
+          "Controla el retorno cruzando suavemente frente al pie de apoyo."
+        ]
+      }
+    },
+    {
+      "id": "abduccion-cadera-corporal",
+      "nombre": "Abducción de cadera tumbado (o con banda)",
+      "grupoPrincipal": "Glúteos",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "abduccion-cadera-maquina",
+        "abduccion-cadera-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Acuéstate de lado alineando cabeza, cadera y pies (usa banda si dispones).",
+          "Eleva la pierna superior manteniendo la punta del pie neutra o hacia dentro.",
+          "Sostén 1 segundo arriba evitando girar la pelvis hacia atrás."
+        ]
+      }
+    },
+    {
+      "id": "gemelos-pie-maquina",
+      "nombre": "Elevación de talones de pie en máquina",
+      "grupoPrincipal": "Pantorrillas",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "gemelos-pie-mancuernas",
+        "gemelos-unilateral-corporal",
+        "gemelos-prensa-45",
+        "gemelos-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén rodillas bloqueadas con suavidad sin doblarlas para rebotar.",
+          "Baja profundo y pausa 1–2 segundos en el estiramiento del talón.",
+          "Sube empujando por la base del dedo gordo hasta máxima contracción."
+        ]
+      }
+    },
+    {
+      "id": "gemelos-pie-mancuernas",
+      "nombre": "Elevación de talones de pie con mancuernas",
+      "grupoPrincipal": "Pantorrillas",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "gemelos-pie-maquina",
+        "gemelos-unilateral-corporal",
+        "gemelos-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya el antepié en un escalón o disco grueso con mancuernas firmes a los lados.",
+          "Pausa 1–2 segundos abajo sintiendo estiramiento completo en la pantorrilla.",
+          "Sube lento por la base del dedo gordo sin impulsarte con las rodillas."
+        ]
+      }
+    },
+    {
+      "id": "gemelos-prensa-45",
+      "nombre": "Elevación de talones en prensa 45°",
+      "grupoPrincipal": "Pantorrillas",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "gemelos-pie-mancuernas",
+        "gemelos-pie-maquina",
+        "gemelos-smith"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya solo el antepié en el borde inferior seguro de la plataforma.",
+          "Sin carga axial en la columna, concéntrate en el rango completo del tobillo.",
+          "Evita los rebotes rápidos pausando abajo en cada repetición."
+        ]
+      }
+    },
+    {
+      "id": "gemelos-smith",
+      "nombre": "Elevación de talones en máquina Smith",
+      "grupoPrincipal": "Pantorrillas",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina Smith",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "gemelos-pie-mancuernas",
+        "gemelos-prensa-45",
+        "gemelos-pie-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Usa un escalón estable bajo las puntas de los pies y asegura los topes.",
+          "Mantén el tronco recto y aprieta el abdomen.",
+          "Pausa abajo en máximo estiramiento antes de subir."
+        ]
+      }
+    },
+    {
+      "id": "gemelos-unilateral-corporal",
+      "nombre": "Elevación de talones a una pierna",
+      "grupoPrincipal": "Pantorrillas",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "gemelos-pie-mancuernas",
+        "gemelos-pie-maquina",
+        "gemelos-prensa-45"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apóyate en un escalón y usa la pared solo para mantener el equilibrio.",
+          "Haz todo el recorrido lento con pausa abajo de 2 segundos.",
+          "Completa el mismo número de repeticiones en ambas piernas."
+        ]
+      }
+    },
+    {
+      "id": "gemelos-sentado-maquina",
+      "nombre": "Elevación de talones sentado en máquina",
+      "grupoPrincipal": "Pantorrillas",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "gemelos-sentado-mancuernas",
+        "gemelos-pie-mancuernas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ajusta los soportes sobre la parte distal del muslo justo antes de la rodilla.",
+          "Mantén rodillas a 90° para enfatizar el sóleo.",
+          "Baja a estiramiento completo y sube en ritmo pausado."
+        ]
+      }
+    },
+    {
+      "id": "gemelos-sentado-mancuernas",
+      "nombre": "Elevación de talones sentado con mancuernas",
+      "grupoPrincipal": "Pantorrillas",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "gemelos-sentado-maquina",
+        "gemelos-pie-mancuernas"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya las mancuernas sobre las rodillas manteniendo los pies en un disco o escalón.",
+          "Realiza una pausa clara en la parte inferior antes de extender.",
+          "Evita ayudarte inclinando el torso hacia delante."
+        ]
+      }
+    },
+    {
+      "id": "curl-muneca-barra",
+      "nombre": "Curl de muñeca con barra (apoyado)",
+      "grupoPrincipal": "Antebrazo",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "curl-muneca-mancuernas",
+        "curl-muneca-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya ambos antebrazos sobre un banco o muslos dejando muñecas libres.",
+          "Deja rodar suavemente la barra hasta los dedos antes de flexionar arriba.",
+          "Evita despegar los antebrazos durante la repetición."
+        ]
+      }
+    },
+    {
+      "id": "curl-muneca-mancuernas",
+      "nombre": "Curl de muñeca con mancuernas",
+      "grupoPrincipal": "Antebrazo",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "curl-muneca-barra",
+        "curl-muneca-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Mantén el antebrazo fijo sobre el banco con palma hacia arriba.",
+          "Controla la apertura hasta máximo rango cómodo y flexiona firme.",
+          "Usa cargas moderadas cuidando tendones de la muñeca."
+        ]
+      }
+    },
+    {
+      "id": "curl-muneca-polea",
+      "nombre": "Curl de muñeca en polea baja",
+      "grupoPrincipal": "Antebrazo",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "curl-muneca-mancuernas",
+        "curl-muneca-barra"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Coloca un banco frente a la polea baja para apoyar bien el antebrazo.",
+          "Mantén tensión constante desde abajo hasta la contracción final.",
+          "Realiza repeticiones controladas sin balancear los codos."
+        ]
+      }
+    },
+    {
+      "id": "curl-inverso-barra",
+      "nombre": "Curl inverso con barra (braquiorradial/extensores)",
+      "grupoPrincipal": "Antebrazo",
+      "gruposSecundarios": [
+        "Bíceps"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Barra libre",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "curl-martillo-mancuernas",
+        "curl-martillo-polea"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Usa agarre prono (palmas abajo) preferentemente en barra Z para cuidar muñecas.",
+          "Fija los codos a los costados y sube manteniendo muñecas neutras.",
+          "Controla la bajada 2–3 segundos para cargar extensores y braquiorradial."
+        ]
+      }
+    },
+    {
+      "id": "paseo-granjero",
+      "nombre": "Paseo del granjero (Farmer's Walk)",
+      "grupoPrincipal": "Antebrazo",
+      "gruposSecundarios": [
+        "Abdomen"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "colgada-barra"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Camina erguido con hombros atrás y abajo, sin encoger trapecios hacia orejas.",
+          "Mantén el abdomen firme evitando inclinar el tronco al caminar.",
+          "Registra distancia o segundos sostenidos en vez de repeticiones."
+        ]
+      }
+    },
+    {
+      "id": "colgada-barra",
+      "nombre": "Colgada en barra (Dead Hang)",
+      "grupoPrincipal": "Antebrazo",
+      "gruposSecundarios": [
+        "Espalda"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "paseo-granjero"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Agarra firme la barra con pulgares rodeándola (agarre completo).",
+          "Mantén los hombros activos o relajados de forma controlada según tolerancia.",
+          "Sostén por tiempo hasta cerca del fallo de agarre."
+        ]
+      }
+    },
+    {
+      "id": "crunch-polea-alta",
+      "nombre": "Crunch en polea alta (con cuerda)",
+      "grupoPrincipal": "Abdomen",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Media",
+      "equivalentes": [
+        "elevacion-piernas-silla-romana",
+        "plancha-frontal",
+        "crunch-maquina"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Arrodíllate con cadera fija y cuerda sujeta junto a la frente/sienes.",
+          "Flexiona la columna acercando las costillas hacia la pelvis (no tires con brazos).",
+          "Exhala al contraer y extiende controladamente manteniendo tensión arriba."
+        ]
+      }
+    },
+    {
+      "id": "crunch-maquina",
+      "nombre": "Crunch en máquina guiada",
+      "grupoPrincipal": "Abdomen",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "elevacion-piernas-silla-romana",
+        "plancha-frontal",
+        "crunch-polea-alta"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Ajusta el asiento para que el eje coincida con tu cintura/abdomen.",
+          "Concéntrate en enrollar la columna llevando esternón hacia pubis.",
+          "Sube lento para no usar impulso con los pies."
+        ]
+      }
+    },
+    {
+      "id": "elevacion-piernas-barra",
+      "nombre": "Elevación de piernas colgado en barra",
+      "grupoPrincipal": "Abdomen",
+      "gruposSecundarios": [
+        "Antebrazo"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Alta",
+      "equivalentes": [
+        "elevacion-piernas-silla-romana",
+        "crunch-polea-alta",
+        "plancha-frontal"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Evita el balanceo partiendo desde posición muerta antes de cada subida.",
+          "Enrosca la pelvis hacia el pecho en el último tercio para trabajar el abdomen.",
+          "Baja lento frenando antes de arquear la zona lumbar."
+        ]
+      }
+    },
+    {
+      "id": "elevacion-piernas-silla-romana",
+      "nombre": "Elevación de piernas en silla romana",
+      "grupoPrincipal": "Abdomen",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "plancha-frontal",
+        "crunch-maquina",
+        "crunch-polea-alta"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya firme los antebrazos y pega la espalda baja contra el respaldo.",
+          "Eleva rodillas o piernas rectas haciendo retroversión pélvica arriba.",
+          "Desciende despacio sin perder apoyo en la zona lumbar."
+        ]
+      }
+    },
+    {
+      "id": "plancha-frontal",
+      "nombre": "Plancha abdominal frontal",
+      "grupoPrincipal": "Abdomen",
+      "gruposSecundarios": [
+        "Hombros"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "rueda-abdominal",
+        "crunch-polea-alta",
+        "elevacion-piernas-silla-romana"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Apoya antebrazos alineando codos bajo hombros con cuerpo recto de cabeza a talones.",
+          "Aprieta glúteos y abdomen haciendo ligera retroversión pélvica para no hundir lumbares.",
+          "Respira controlado y registra tiempo bajo tensión (puedes añadir disco en espalda)."
+        ]
+      }
+    },
+    {
+      "id": "rueda-abdominal",
+      "nombre": "Rueda abdominal / Plancha lastrada",
+      "grupoPrincipal": "Abdomen",
+      "gruposSecundarios": [
+        "Hombros"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Media",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "plancha-frontal",
+        "crunch-polea-alta",
+        "plancha-lateral"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Inicia con glúteos apretados y ligera curvatura neutra/retroversión pélvica.",
+          "Avanza solo hasta donde puedas sostener el core sin hundir la zona lumbar.",
+          "Regresa empujando con el abdomen y los dorsales en coordinación."
+        ]
+      }
+    },
+    {
+      "id": "press-pallof-polea",
+      "nombre": "Press Pallof en polea",
+      "grupoPrincipal": "Abdomen",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "plancha-lateral",
+        "plancha-frontal"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Colócate de lado a la polea a la altura del esternón con rodillas semiflexionadas.",
+          "Extiende los brazos al frente resistiendo la rotación que tira del cable.",
+          "Sostén 1–2 segundos extendido antes de regresar al pecho."
+        ]
+      }
+    },
+    {
+      "id": "plancha-lateral",
+      "nombre": "Plancha lateral",
+      "grupoPrincipal": "Abdomen",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "press-pallof-polea",
+        "plancha-frontal"
+      ],
+      "esPersonalizado": false,
+      "visuals": {
+        "cues": [
+          "Alinea el codo directamente bajo el hombro y eleva la cadera en línea recta.",
+          "Aprieta glúteos y oblicuo inferior evitando que la pelvis caiga o rote.",
+          "Respira de forma controlada durante todo el tiempo bajo tensión."
+        ]
+      }
+    }
+  ],
+  "workoutTemplates": [
+    {
+      "id": "tren-inferior-gluteo-sentadilla",
+      "nombre": "Tren inferior — Enfoque glúteo y sentadilla",
+      "seriesSugeridas": "3-4",
+      "seriesObjetivo": {
+        "min": 3,
+        "max": 4
+      },
+      "exerciseIds": [
+        "hip-thrust-barra",
+        "sentadilla-trasera-barra",
+        "sentadilla-bulgara-mancuernas",
+        "abduccion-cadera-maquina",
+        "gemelos-pie-maquina"
+      ],
+      "opcionales": [
+        "patada-gluteo-polea"
+      ],
+      "modoGuiado": true,
+      "notaPrincipiante": "Enfocado en glúteos y cuádriceps con alternativas listas si alguna máquina o barra está ocupada."
+    },
+    {
+      "id": "tren-inferior-cadena-posterior",
+      "nombre": "Tren inferior — Enfoque cadena posterior (femorales y glúteo)",
+      "seriesSugeridas": "3-4",
+      "seriesObjetivo": {
+        "min": 3,
+        "max": 4
+      },
+      "exerciseIds": [
+        "rdl-barra",
+        "prensa-45",
+        "curl-femoral-sentado",
+        "extension-cuadriceps-maquina",
+        "gemelos-sentado-maquina"
+      ],
+      "opcionales": [
+        "gemelos-pie-maquina"
+      ],
+      "modoGuiado": true,
+      "notaPrincipiante": "Enfocado en isquiotibiales, glúteos y cuádriceps con respaldos en mancuernas o peso corporal."
+    },
+    {
+      "id": "espalda-biceps",
+      "nombre": "Espalda y bíceps (tirón)",
+      "seriesSugeridas": "3-4",
+      "seriesObjetivo": {
+        "min": 3,
+        "max": 4
+      },
+      "exerciseIds": [
+        "jalon-pecho-polea",
+        "remo-sentado-polea",
+        "pullover-polea",
+        "curl-barra",
+        "curl-inclinado-mancuernas"
+      ],
+      "opcionales": [
+        "pajaros-mancuernas",
+        "curl-martillo-mancuernas",
+        "curl-muneca-mancuernas"
+      ],
+      "modoGuiado": true,
+      "notaPrincipiante": "Rutina guiada de tirón con opciones sin polea si solo cuentas con mancuernas o barra en un gimnasio pequeño."
+    },
+    {
+      "id": "pecho-hombros-triceps",
+      "nombre": "Pecho, hombros y tríceps (empuje)",
+      "seriesSugeridas": "3-4",
+      "seriesObjetivo": {
+        "min": 3,
+        "max": 4
+      },
+      "exerciseIds": [
+        "press-plano-barra",
+        "press-inclinado-mancuernas",
+        "peck-deck",
+        "elevaciones-laterales-mancuernas",
+        "extension-triceps-polea"
+      ],
+      "opcionales": [
+        "press-hombro-mancuernas"
+      ],
+      "modoGuiado": true,
+      "notaPrincipiante": "Rutina guiada de empuje con transiciones ágiles y sustitutos directos sin depender de máquinas específicas."
+    },
+    {
+      "id": "tren-superior-completo",
+      "nombre": "Tren superior completo (para semanas de 3 o 4 días)",
+      "seriesSugeridas": "3-4",
+      "seriesObjetivo": {
+        "min": 3,
+        "max": 4
+      },
+      "exerciseIds": [
+        "jalon-pecho-polea",
+        "press-plano-barra",
+        "remo-sentado-polea",
+        "elevaciones-laterales-mancuernas",
+        "curl-barra",
+        "extension-triceps-polea"
+      ],
+      "opcionales": [
+        "pajaros-mancuernas",
+        "plancha-frontal"
+      ],
+      "superserieSugerida": [
+        "curl-barra",
+        "extension-triceps-polea"
+      ],
+      "modoGuiado": true,
+      "notaPrincipiante": "Sesión completa de tren superior pensada para avanzar con calma y cambiar de ejercicio al instante si hace falta."
+    }
+  ],
+  "appConfig": {
+    "targetAudience": "principiantes",
+    "guidedMode": true,
+    "trackTonnage": false,
+    "trackEstimated1RM": false,
+    "requireDetailedFormLogging": false,
+    "smallGymFallbackPriority": [
+      "Mancuernas",
+      "Peso corporal",
+      "Barra libre"
+    ]
+  }
+}

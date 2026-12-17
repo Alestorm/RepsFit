@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "RepsFit - Gym Tracker",
+  "short_name": "RepsFit",
+  "description": "Aplicación Web Progresiva de entrenamiento, rutinas inteligentes y tracking de sobrecarga progresiva.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

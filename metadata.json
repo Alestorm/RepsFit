@@ -1,0 +1,6 @@
+{
+  "name": "PulseFit - PWA de Entrenamiento & Gym Tracker",
+  "description": "Aplicación Web Progresiva de entrenamiento offline-first con rutinas inteligentes, sobrecarga progresiva, mapa anatómico y temporizador dinámico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,114 @@
+================================================================================
+REGISTRO DE CAMBIOS (CHANGELOG) E IMPACTO EN LAS ESPECIFICACIONES INICIALES
+APLICACIÓN PWA DE ENTRENAMIENTO Y TRACKING DE GIMNASIO
+================================================================================
+
+1. RESUMEN EJECUTIVO
+--------------------------------------------------------------------------------
+Al consolidar el diseño técnico, el sistema de colores dinámicos, la gestión de
+videos sin API keys y el nuevo catálogo unificado (`exercises_unificado.json` con
+101 ejercicios y 5 plantillas), la arquitectura base se mantiene intacta:
+React + TypeScript + Vite + Tailwind + Zustand + Dexie.js (IndexedDB) + PWA en
+Vercel, 100 % offline y sin backend.
+
+Los cambios siguientes detallan qué modificar en el código generado (ej. Google
+AI Studio) y cómo afecta cada sección de las especificaciones iniciales.
+
+2. CAMBIOS EN EL CATÁLOGO Y SEED INICIAL (Impacta Sección 5B y 9)
+--------------------------------------------------------------------------------
+- Archivo de catálogo:
+  * Antes: `exercises.json` como arreglo plano (`Exercise[]`) con 35–45 ejercicios.
+  * Ahora: `exercises_unificado.json` como objeto raíz con:
+    - `schemaVersion: 1`
+    - `catalogVersion: "1.1.0"`
+    - `exercises`: 101 ejercicios en `kebab-case`, con `equipo` único por variante
+      (para no mezclar historiales de barra, mancuerna y máquina en gráficas),
+      `esPersonalizado: false` y 3 `visuals.cues` técnicos por ejercicio.
+    - `workoutTemplates`: 5 plantillas predeterminadas vinculadas por `id`.
+- Cambios en `db.ts` (Dexie.js):
+  * Guardar `catalogVersion` en `userSettings` o en una tabla de metadatos para
+    hacer seed/actualización idempotente (`bulkPut`) cuando cambie la versión.
+  * Poblar tanto `db.exercises` como `db.templates` desde
+    `exercises_unificado.json` en la primera carga.
+
+3. CAMBIOS EN TIPOS DE DATOS `types.ts` (Impacta Sección 5A y 5B)
+--------------------------------------------------------------------------------
+- Ampliar `Exercise` con los campos visuales y de video opcional:
+  * `visuals?: { stepImages?: [string, string]; cues?: string[] }`
+  * `videoUrl?: string` (opcional; enlace directo fijado bajo demanda).
+- Ampliar `WorkoutTemplate` (o crear `SeedTemplate`) para soportar los nuevos
+  metadatos de las 5 plantillas:
+  * `seriesSugeridas?: string` (ej. "3-4")
+  * `seriesObjetivo: { min: number; max: number }` (numérico, evita parsear texto)
+  * `opcionales?: string[]` (ejercicios ocultos en modo Rápida y disponibles en
+    Normal/Intensa o para añadir manualmente)
+  * `superserieSugerida?: [string, string]` (par antagonista sugerido).
+- Añadir en `UserSettings`:
+  * `accentColor: string` (hexadecimal del tema dinámico del usuario)
+  * `unit: 'kg' | 'lb'` (la unidad canónica interna sigue siendo siempre `kg`)
+  * `videoSearchPrefs?: { preferShorts?: boolean; preferredChannel?: string }`
+
+4. CAMBIOS EN `intensityEngine.ts` (Impacta Sección 7B)
+--------------------------------------------------------------------------------
+- Respecto a `opcionales`:
+  * Modo Rápida: Excluir `opcionales` y elegir los 3–4 prioritarios de
+    `exerciseIds` (priorizando compuestos sobre `Aislamiento`).
+  * Modo Normal / Intensa: Permitir mostrar/activar `opcionales` sin romper la
+    base de 4–5 ejercicios.
+- Respecto a `tren-superior-completo` (6 ejercicios base):
+  * Ajustar el motor para permitir 6 ejercicios en Normal/Intensa (o recortar a
+    4–5 respetando el bloque `superserieSugerida`).
+- Respecto a `superserieSugerida`:
+  * Usar el par definido en la plantilla (`curl-barra` + `extension-triceps-polea`)
+    como primera prioridad antes de calcular emparejamientos automáticos.
+- Respecto a `seriesObjetivo`:
+  * Tomar `min` y `max` directamente del template en lugar de valores fijos.
+
+5. CAMBIOS EN SUSTITUCIÓN EN VIVO (Impacta Sección 7C)
+--------------------------------------------------------------------------------
+- Garantía para gimnasios pequeños: Los 47 ejercicios de `Máquina guiada`,
+  `Polea` o `Máquina Smith` ya incluyen al menos un equivalente directo con
+  `Mancuernas`, `Peso corporal` o `Barra libre`.
+- Prioridad sugerida de ordenamiento en el modal "Sustituir Ejercicio en Vivo":
+  1. Primero `equivalentes` con mismo `patronMovimiento` y distinto `equipo`.
+  2. Si hay molestia lumbar activa: priorizar `demandaLumbar: 'Baja'`.
+  3. Si hay molestia de muñeca/agarre: priorizar `demandaAgarre: 'Baja'`.
+
+6. CAMBIOS EN VISUALES, VIDEOS Y RESTRICCIÓN OFFLINE (Impacta Sección 2 y 6)
+--------------------------------------------------------------------------------
+- Cero servicios externos, cero API keys y cero `<iframe>` de YouTube.
+- Crear `videoHelper.ts` con la estrategia híbrida:
+  * Si `exercise.videoUrl` existe -> abrir ese enlace externo.
+  * Si está vacío -> generar al vuelo URL de búsqueda de YouTube usando
+    `nombre + equipo + 'tecnica correcta'` (+ `shorts` o canal preferido).
+- Detectar `navigator.onLine` para habilitar el botón "Ver técnica ↗" solo con
+  conexión y abrirlo con `target="_blank" rel="noopener noreferrer"`.
+- Mostrar siempre offline el mapa anatómico SVG y los 3 `visuals.cues`.
+- Auditar `package.json` e `index.html` (crítico si se generó en Google AI
+  Studio): eliminar `@google/genai`, variables de API key, `importmap` de CDN,
+  Google Fonts remotas y cualquier script de analítica.
+
+7. CAMBIOS EN TEMA DINÁMICO Y UI (Impacta Sección 4 y 8)
+--------------------------------------------------------------------------------
+- Inyectar en `:root` las 4 variables dinámicas: `--accent-primary`,
+  `--accent-foreground` (calculado por luminancia para WCAG AA >= 4.5:1),
+  `--accent-border` y `--accent-soft`.
+- Mantener fijos los colores semánticos de dominio:
+  * Completado/Recuperado: `#10B981`
+  * Modo Rápida: `#38BDF8` | Modo Normal: `--accent-primary` | Intensa: `#F97316`
+  * Advertencia (< 48h): `#FBBF24` | Crítica (Lumbar/Agarre Alto): `#EF4444`
+- Aplicar `tabular-nums` en pesos, repeticiones, RIR y temporizador.
+- Mantener botones >= 44–48 px de alto en Entrenamiento Activo.
+- Añadir la vista **6. Ajustes / Personalización** en la navegación (color de
+  acento, `kg`/`lb`, preferencias de video y respaldo JSON).
+
+8. IMPACTO EN PRUEBAS Y PLAN DE ENTREGA (Impacta Sección 9)
+--------------------------------------------------------------------------------
+- Prueba obligatoria de fatiga lumbar: Usar `tren-inferior-gluteo-sentadilla`
+  (`hip-thrust-barra` + `sentadilla-trasera-barra`, ambos `demandaLumbar: 'Alta'`)
+  con 4 series cada uno para verificar que se dispare la alerta de > 6 series.
+- Prueba de modo offline real: Exportar de AI Studio, correr `build` + `preview`
+  y probar en DevTools (`Offline`) y en teléfono real (modo avión) para validar
+  Service Worker (`vite-plugin-pwa`), `navigator.storage?.persist()`,
+  `WakeLock`, `AudioContext` y temporizador por `endTime - Date.now()`.
+================================================================================
