@@ -47,7 +47,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       const a = document.createElement('a');
       const dateStr = new Date().toISOString().split('T')[0];
       a.href = url;
-      a.download = `PulseFit_Backup_${dateStr}.json`;
+      a.download = `RepsFit_Backup_${dateStr}.json`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -297,7 +297,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           </h3>
         </div>
         <p className="text-xs text-zinc-400">
-          PulseFit opera 100% offline en tu dispositivo. Catálogo v{settings.catalogVersion || '1.2.0'}.
+          RepsFit opera 100% offline en tu dispositivo. Catálogo v{settings.catalogVersion || '1.2.0'}.
         </p>
 
         {importStatus && (

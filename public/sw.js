@@ -1,5 +1,5 @@
-// PulseFit Service Worker - Offline-First
-const CACHE_NAME = 'pulsefit-v3';
+// RepsFit Service Worker - Offline-First
+const CACHE_NAME = 'repsfit-v3';
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',

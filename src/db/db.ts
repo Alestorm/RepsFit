@@ -11,7 +11,7 @@ import {
 import { DEFAULT_EXERCISES, CATALOG_VERSION } from '../data/defaultExercises';
 import { DEFAULT_TEMPLATES } from '../data/defaultTemplates';
 
-export class PulseFitDatabase extends Dexie {
+export class RepsFitDatabase extends Dexie {
   exercises!: Table<Exercise, string>;
   templates!: Table<WorkoutTemplate, string>;
   sessions!: Table<WorkoutSession, string>;
@@ -19,7 +19,7 @@ export class PulseFitDatabase extends Dexie {
   userSettings!: Table<UserSettings, string>;
 
   constructor() {
-    super('PulseFitDB');
+    super('RepsFitDB');
     this.version(1).stores({
       exercises: 'id, nombre, grupoPrincipal, patronMovimiento, equipo, demandaLumbar, demandaAgarre, esPersonalizado',
       templates: 'id, nombre, categoria, creadoEn',
@@ -30,7 +30,7 @@ export class PulseFitDatabase extends Dexie {
   }
 }
 
-export const db = new PulseFitDatabase();
+export const db = new RepsFitDatabase();
 
 const LEGACY_STARTER_TEMPLATE_IDS = new Set(['push-1', 'pull-1', 'legs-1', 'fullbody-1']);
 
@@ -121,7 +121,7 @@ export async function initializeDatabase(): Promise<void> {
       });
     }
   } catch (error) {
-    console.error('Error initializing PulseFit database:', error);
+    console.error('Error initializing RepsFit database:', error);
   }
 }
 
