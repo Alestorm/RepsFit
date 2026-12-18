@@ -10,10 +10,13 @@ import { DEFAULT_TEMPLATES } from '../data/defaultTemplates';
 import { getWeekCalendarDays, toLocalDateKey } from './weekCalendar';
 import { Exercise } from '../types';
 
-test('catalog integrity: loads v1.2.0 unified catalog (101 exercises, 5 guided templates, appConfig)', () => {
-  assert.equal(CATALOG_VERSION, '1.2.0');
-  assert.equal(DEFAULT_EXERCISES.length, 101);
+test('catalog integrity: loads v1.2.3 unified catalog (105 exercises, 5 guided templates, appConfig)', () => {
+  assert.equal(CATALOG_VERSION, '1.2.3');
+  assert.equal(DEFAULT_EXERCISES.length, 105);
+  assert.ok(DEFAULT_EXERCISES.every(ex => !ex.videoUrl), 'No default exercise should pin a fixed videoUrl');
   assert.equal(DEFAULT_TEMPLATES.length, 5);
+  const adductorExercises = filterExercises(DEFAULT_EXERCISES, { muscle: 'Aductores' });
+  assert.equal(adductorExercises.length, 4);
 
   assert.equal(APP_CONFIG.targetAudience, 'principiantes');
   assert.equal(APP_CONFIG.guidedMode, true);
@@ -134,6 +137,20 @@ test('videoHelper: builds dynamic query with videoSearchPrefs or returns pinned 
   };
   const url2 = getExerciseVideoUrl(exerciseWithCustomUrl, { preferShorts: true });
   assert.equal(url2, 'https://youtu.be/demo123?t=15');
+
+  const aduccionMaquina = DEFAULT_EXERCISES.find(ex => ex.id === 'aduccion-cadera-maquina')!;
+  const aduccionMaquinaUrl = getExerciseVideoUrl(aduccionMaquina);
+  assert.ok(aduccionMaquinaUrl.includes('youtube.com/results?search_query='));
+  const decodedAduccionMaquina = decodeURIComponent(aduccionMaquinaUrl);
+  assert.ok(decodedAduccionMaquina.includes('aductores') && decodedAduccionMaquina.includes('cerrar piernas'));
+
+  const aduccionPolea = DEFAULT_EXERCISES.find(ex => ex.id === 'aduccion-cadera-polea')!;
+  const aduccionSearch = decodeURIComponent(getExerciseVideoUrl(aduccionPolea));
+  assert.ok(aduccionSearch.includes('aductores') && aduccionSearch.includes('cerrar piernas'));
+
+  const abduccionMaquina = DEFAULT_EXERCISES.find(ex => ex.id === 'abduccion-cadera-maquina')!;
+  const abduccionSearch = decodeURIComponent(getExerciseVideoUrl(abduccionMaquina));
+  assert.ok(abduccionSearch.includes('gluteo medio') && abduccionSearch.includes('abrir piernas'));
 });
 
 test('searchHelper & live substitution: curated small-gym order + lumbar/grip priority ranking', () => {
@@ -170,6 +187,25 @@ test('searchHelper & live substitution: curated small-gym order + lumbar/grip pr
     rankedLowLumbar[0].id === 'sentadilla-hack' || rankedLowLumbar[0].id === 'prensa-45',
     `Expected sentadilla-hack or prensa-45 first, got ${rankedLowLumbar[0].id}`
   );
+
+  // Disambiguate Aducción (inner thigh, closing legs) vs Abducción (glute medius, opening legs)
+  const cerrarPiernas = filterExercises(DEFAULT_EXERCISES, { searchTerm: 'cerrar piernas' });
+  assert.equal(cerrarPiernas.length, 4);
+  assert.ok(cerrarPiernas.every(ex => ex.grupoPrincipal === 'Aductores'));
+
+  const abrirPiernas = filterExercises(DEFAULT_EXERCISES, { searchTerm: 'abrir pierna' });
+  assert.equal(abrirPiernas.length, 3);
+  assert.ok(abrirPiernas.every(ex => ex.grupoPrincipal === 'Glúteos' && ex.id.startsWith('abduccion-')));
+
+  const aduccionMaquina = DEFAULT_EXERCISES.find(ex => ex.id === 'aduccion-cadera-maquina')!;
+  const aduccionSubs = rankSubstituteExercises(aduccionMaquina, DEFAULT_EXERCISES);
+  assert.ok(aduccionSubs.every(ex => ex.grupoPrincipal === 'Aductores'));
+
+  const abduccionMaquina = DEFAULT_EXERCISES.find(ex => ex.id === 'abduccion-cadera-maquina')!;
+  const abduccionSubs = rankSubstituteExercises(abduccionMaquina, DEFAULT_EXERCISES);
+  assert.ok(!abduccionSubs.some(ex => ex.grupoPrincipal === 'Aductores'));
+  assert.equal(abduccionSubs[0].id, 'abduccion-cadera-polea');
+  assert.equal(abduccionSubs[1].id, 'abduccion-cadera-corporal');
 });
 
 test('weekCalendar: builds Mon-Sun 7-day grid and maps completed routines accurately', () => {

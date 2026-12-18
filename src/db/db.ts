@@ -65,20 +65,23 @@ export async function initializeDatabase(): Promise<void> {
     }
 
     const existingSettings = await db.userSettings.get('current');
-    const exerciseCount = await db.exercises.count();
+    const currentExercisesSnapshot = await db.exercises.toArray();
+    const exerciseIdsInDb = new Set(currentExercisesSnapshot.map(ex => ex.id));
+    const hasMissingCatalogExercises = DEFAULT_EXERCISES.some(ex => !exerciseIdsInDb.has(ex.id));
     const templateCount = await db.templates.count();
 
     const needsCatalogSeedOrUpgrade =
       !existingSettings ||
       existingSettings.catalogVersion !== CATALOG_VERSION ||
-      exerciseCount === 0 ||
+      currentExercisesSnapshot.length === 0 ||
+      hasMissingCatalogExercises ||
       templateCount === 0;
 
     if (needsCatalogSeedOrUpgrade) {
       await db.transaction('rw', db.exercises, db.templates, db.userSettings, async () => {
         const newExerciseIds = new Set(DEFAULT_EXERCISES.map(ex => ex.id));
 
-        // Remove legacy non-custom seed exercises that were replaced in unified catalog 1.1.0
+        // Remove legacy non-custom seed exercises that were replaced in unified catalog
         const currentExercises = await db.exercises.toArray();
         const obsoleteExerciseIds = currentExercises
           .filter(ex => !ex.esPersonalizado && !newExerciseIds.has(ex.id))
@@ -87,11 +90,15 @@ export async function initializeDatabase(): Promise<void> {
           await db.exercises.bulkDelete(obsoleteExerciseIds);
         }
 
-        // Preserve any user-fixed videoUrl on matching exercise IDs if any existed
+        // Preserve any user-fixed videoUrl on matching exercise IDs (except clearing the temporary v1.2.2 default URL)
         const existingById = new Map(currentExercises.map(ex => [ex.id, ex]));
         const exercisesToPut = DEFAULT_EXERCISES.map(ex => {
           const prev = existingById.get(ex.id);
-          return prev?.videoUrl ? { ...ex, videoUrl: prev.videoUrl } : ex;
+          const isTempSeededUrl =
+            existingSettings?.catalogVersion === '1.2.2' &&
+            ex.id === 'aduccion-cadera-maquina' &&
+            prev?.videoUrl === 'https://www.youtube.com/shorts/hc3Sx_ZOjzk';
+          return prev?.videoUrl && !isTempSeededUrl ? { ...ex, videoUrl: prev.videoUrl } : ex;
         });
         await db.exercises.bulkPut(exercisesToPut);
 

@@ -11,7 +11,8 @@ export type MuscleGroup =
   | 'Glúteos'
   | 'Pantorrillas'
   | 'Antebrazo'
-  | 'Abdomen';
+  | 'Abdomen'
+  | 'Aductores';
 
 export type MovementPattern =
   | 'Empuje horizontal'
@@ -52,6 +53,7 @@ export interface Exercise {
   visuals?: ExerciseVisuals;
   videoUrl?: string;
   notas?: string;
+  searchTags?: string[];
 }
 
 export interface CatalogAppConfig {

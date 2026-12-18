@@ -1,20 +1,18 @@
 // RepsFit Service Worker - Offline-First
-const CACHE_NAME = 'repsfit-v3';
+const CACHE_NAME = 'repsfit-v8';
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',
   '/manifest.webmanifest',
-  '/icon.svg',
-  '/src/main.tsx',
-  '/src/index.css'
+  '/icon.svg'
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(PRECACHE_ASSETS).catch(() => {
-        // Continue even if some individual bundle asset hashes are dynamic
-      });
+      return Promise.allSettled(
+        PRECACHE_ASSETS.map((url) => cache.add(url))
+      );
     }).then(() => self.skipWaiting())
   );
 });

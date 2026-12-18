@@ -230,6 +230,26 @@ export const AnatomyMap: React.FC<AnatomyMapProps> = ({
                 onClick={() => handleMuscleClick('Cuádriceps')}
               />
 
+              {/* Aductores (Inner Thighs) */}
+              <path
+                id="front-adductors-left"
+                d="M 90 176 L 96 176 C 97 198, 95 220, 92 238 C 88 232, 87 206, 90 176 Z"
+                fill={getMuscleFill('Aductores')}
+                stroke={getMuscleStroke('Aductores')}
+                strokeWidth="1.3"
+                className="cursor-pointer transition hover:opacity-80"
+                onClick={() => handleMuscleClick('Aductores')}
+              />
+              <path
+                id="front-adductors-right"
+                d="M 110 176 L 104 176 C 103 198, 105 220, 108 238 C 112 232, 113 206, 110 176 Z"
+                fill={getMuscleFill('Aductores')}
+                stroke={getMuscleStroke('Aductores')}
+                strokeWidth="1.3"
+                className="cursor-pointer transition hover:opacity-80"
+                onClick={() => handleMuscleClick('Aductores')}
+              />
+
               {/* Rodillas Base */}
               <circle cx="83" cy="248" r="4.5" fill="#18181B" stroke="#3F3F46" />
               <circle cx="117" cy="248" r="4.5" fill="#18181B" stroke="#3F3F46" />

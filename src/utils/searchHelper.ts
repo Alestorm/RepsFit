@@ -63,7 +63,8 @@ export function filterExercises(
           ex.grupoPrincipal,
           ...ex.gruposSecundarios,
           ex.equipo,
-          ex.patronMovimiento
+          ex.patronMovimiento,
+          ...(ex.searchTags || [])
         ],
         searchTerm
       );

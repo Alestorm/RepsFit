@@ -8,9 +8,20 @@ export function getExerciseVideoUrl(exercise: Exercise, prefs?: VideoSearchPrefs
     return exercise.videoUrl.trim();
   }
 
+  const baseName = exercise.nombre.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  const isAdduction = exercise.grupoPrincipal === 'Aductores' || exercise.id.startsWith('aduccion-');
+  const isAbduction = exercise.id.startsWith('abduccion-');
+
+  const disambiguationTerm = isAdduction
+    ? 'aductores cara interna cerrar piernas'
+    : isAbduction
+    ? 'gluteo medio abrir piernas'
+    : '';
+
   const parts = [
-    exercise.nombre,
+    baseName,
     exercise.equipo,
+    disambiguationTerm,
     'tecnica correcta',
     prefs?.preferShorts ? 'shorts' : '',
     prefs?.preferredChannel?.trim() || ''

@@ -446,7 +446,7 @@ export const ActiveWorkoutView: React.FC<ActiveWorkoutViewProps> = ({
           const isSuperset = !!sessionEx.superserieConId;
           const cuesOpen = expandedCues[exercise.id] ?? false;
           const exKey = `${exercise.id}-${exIndex}`;
-          const manualInputsOpen = expandedSetInputs[exKey] ?? false;
+          const manualInputsOpen = expandedSetInputs[exKey] ?? true;
           let effectiveSetCounter = 0;
 
           return (

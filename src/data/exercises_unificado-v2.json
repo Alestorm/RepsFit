@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.2.0",
+  "catalogVersion": "1.2.3",
   "exercises": [
     {
       "id": "press-plano-barra",
@@ -1929,7 +1929,7 @@
     },
     {
       "id": "abduccion-cadera-maquina",
-      "nombre": "Abducción de cadera en máquina",
+      "nombre": "Abducción de cadera en máquina (abrir piernas · glúteo medio)",
       "grupoPrincipal": "Glúteos",
       "gruposSecundarios": [],
       "patronMovimiento": "Aislamiento",
@@ -1937,21 +1937,29 @@
       "demandaLumbar": "Baja",
       "demandaAgarre": "Baja",
       "equivalentes": [
-        "abduccion-cadera-corporal",
-        "abduccion-cadera-polea"
+        "abduccion-cadera-polea",
+        "abduccion-cadera-corporal"
       ],
       "esPersonalizado": false,
+      "searchTags": [
+        "abductor",
+        "abductores",
+        "abrir piernas",
+        "gluteo medio",
+        "gluteo lateral",
+        "cara externa"
+      ],
       "visuals": {
         "cues": [
           "Siéntate con torso firme (o ligeramente inclinado al frente para glúteo superior).",
-          "Abre empujando con la cara externa de los muslos y pausa 1 segundo.",
+          "Abre las piernas empujando con la cara externa de los muslos y pausa 1 segundo.",
           "Controla el cierre sin dejar que las placas choquen."
         ]
       }
     },
     {
       "id": "abduccion-cadera-polea",
-      "nombre": "Abducción lateral de cadera en polea",
+      "nombre": "Abducción lateral de cadera en polea (abrir pierna · glúteo medio)",
       "grupoPrincipal": "Glúteos",
       "gruposSecundarios": [],
       "patronMovimiento": "Aislamiento",
@@ -1959,21 +1967,29 @@
       "demandaLumbar": "Baja",
       "demandaAgarre": "Baja",
       "equivalentes": [
-        "abduccion-cadera-corporal",
-        "abduccion-cadera-maquina"
+        "abduccion-cadera-maquina",
+        "abduccion-cadera-corporal"
       ],
       "esPersonalizado": false,
+      "searchTags": [
+        "abductor",
+        "abductores",
+        "abrir pierna",
+        "gluteo medio",
+        "gluteo lateral",
+        "cara externa"
+      ],
       "visuals": {
         "cues": [
           "Sujétate a la torre y fija la tobillera en la pierna exterior.",
-          "Lleva la pierna hacia fuera y ligeramente atrás sin inclinar el torso.",
+          "Aleja la pierna hacia afuera y ligeramente atrás sin inclinar el torso.",
           "Controla el retorno cruzando suavemente frente al pie de apoyo."
         ]
       }
     },
     {
       "id": "abduccion-cadera-corporal",
-      "nombre": "Abducción de cadera tumbado (o con banda)",
+      "nombre": "Abducción de cadera tumbado o con banda (abrir pierna · glúteo)",
       "grupoPrincipal": "Glúteos",
       "gruposSecundarios": [],
       "patronMovimiento": "Aislamiento",
@@ -1985,10 +2001,18 @@
         "abduccion-cadera-polea"
       ],
       "esPersonalizado": false,
+      "searchTags": [
+        "abductor",
+        "abductores",
+        "abrir pierna",
+        "gluteo medio",
+        "gluteo lateral",
+        "banda"
+      ],
       "visuals": {
         "cues": [
           "Acuéstate de lado alineando cabeza, cadera y pies (usa banda si dispones).",
-          "Eleva la pierna superior manteniendo la punta del pie neutra o hacia dentro.",
+          "Abre y eleva la pierna superior manteniendo la punta del pie neutra o hacia dentro.",
           "Sostén 1 segundo arriba evitando girar la pelvis hacia atrás."
         ]
       }
@@ -2474,6 +2498,132 @@
           "Alinea el codo directamente bajo el hombro y eleva la cadera en línea recta.",
           "Aprieta glúteos y oblicuo inferior evitando que la pelvis caiga o rote.",
           "Respira de forma controlada durante todo el tiempo bajo tensión."
+        ]
+      }
+    },
+    {
+      "id": "aduccion-cadera-maquina",
+      "nombre": "Aducción de cadera en máquina (cerrar piernas · aductores)",
+      "grupoPrincipal": "Aductores",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Máquina guiada",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "aduccion-cadera-polea",
+        "aduccion-cadera-corporal",
+        "aduccion-cadera-mancuerna"
+      ],
+      "esPersonalizado": false,
+      "searchTags": [
+        "aductor",
+        "aductores",
+        "cerrar piernas",
+        "cara interna",
+        "muslo interno",
+        "ingle"
+      ],
+      "visuals": {
+        "cues": [
+          "Pega espalda y pelvis al respaldo sujetando los mangos laterales.",
+          "Cierra las rodillas apretando los aductores (cara interna) y pausa 1 segundo en el centro.",
+          "Abre con control en 2–3 segundos sin dejar que golpeen las placas."
+        ]
+      }
+    },
+    {
+      "id": "aduccion-cadera-mancuerna",
+      "nombre": "Aducción de cadera Copenhague o tumbado con mancuerna (aductores)",
+      "grupoPrincipal": "Aductores",
+      "gruposSecundarios": [
+        "Abdomen"
+      ],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Mancuernas",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "aduccion-cadera-corporal",
+        "aduccion-cadera-maquina",
+        "aduccion-cadera-polea"
+      ],
+      "esPersonalizado": false,
+      "searchTags": [
+        "aductor",
+        "aductores",
+        "cerrar piernas",
+        "cara interna",
+        "muslo interno",
+        "copenhague"
+      ],
+      "visuals": {
+        "cues": [
+          "En versión lateral o con mancuerna ligera, alinea cadera y tronco.",
+          "Eleva o junta la pierna buscando tensión firme en la cara interna del muslo sin forzar.",
+          "Controla el descenso evitando tirones en la ingle."
+        ]
+      }
+    },
+    {
+      "id": "aduccion-cadera-corporal",
+      "nombre": "Aducción de cadera en suelo con cojín o pelota (cerrar rodillas)",
+      "grupoPrincipal": "Aductores",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Peso corporal",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "aduccion-cadera-maquina",
+        "aduccion-cadera-polea",
+        "aduccion-cadera-mancuerna"
+      ],
+      "esPersonalizado": false,
+      "searchTags": [
+        "aductor",
+        "aductores",
+        "cerrar piernas",
+        "cerrar rodillas",
+        "cara interna",
+        "muslo interno"
+      ],
+      "visuals": {
+        "cues": [
+          "Acuéstate de lado o boca arriba presionando un cojín/pelota entre rodillas.",
+          "Cierra y aprieta firme durante 1–2 segundos sin arquear la espalda baja.",
+          "Libera despacio manteniendo un rango cómodo y sin dolor."
+        ]
+      }
+    },
+    {
+      "id": "aduccion-cadera-polea",
+      "nombre": "Aducción de cadera en polea baja (cerrar pierna · aductores)",
+      "grupoPrincipal": "Aductores",
+      "gruposSecundarios": [],
+      "patronMovimiento": "Aislamiento",
+      "equipo": "Polea",
+      "demandaLumbar": "Baja",
+      "demandaAgarre": "Baja",
+      "equivalentes": [
+        "aduccion-cadera-maquina",
+        "aduccion-cadera-corporal",
+        "aduccion-cadera-mancuerna"
+      ],
+      "esPersonalizado": false,
+      "searchTags": [
+        "aductor",
+        "aductores",
+        "cerrar pierna",
+        "cerrar piernas",
+        "cara interna",
+        "muslo interno"
+      ],
+      "visuals": {
+        "cues": [
+          "Sujétate a la torre con la tobillera en la pierna de trabajo.",
+          "Cruza y acerca la pierna hacia adentro controlando el torso sin balanceos.",
+          "Regresa lento manteniendo tensión en la cara interna del muslo."
         ]
       }
     }

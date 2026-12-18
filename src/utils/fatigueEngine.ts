@@ -19,7 +19,8 @@ export const ALL_MUSCLE_GROUPS: MuscleGroup[] = [
   'Glúteos',
   'Pantorrillas',
   'Antebrazo',
-  'Abdomen'
+  'Abdomen',
+  'Aductores'
 ];
 
 /**
